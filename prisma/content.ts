@@ -1053,4 +1053,198 @@ export const DIALOGUE_LESSONS: DialogueLesson[] = [
       },
     ],
   },
+  {
+    slug: "meskel",
+    title: "Meskel",
+    titleAm: "መስቀል",
+    lines: [
+      {
+        ...DAWIT,
+        am: "ሳራ፣ በያዝነው ሳምንት መስቀል አለ፣ ታውቂያለሽ ስለ በዓሉ ታሪክ?",
+        en: "Sara, Meskel is this week — do you know the history of the holiday?",
+      },
+      {
+        ...SARA,
+        am: '"መስቀል" ስለሚለው ቃል ትርጉም ትንሽ አውቃለሁ፣ ግን ታሪኩን በደንብ አላውቅም።',
+        en: 'I know a little about the meaning of the word "Meskel," but I don\'t know the history well.',
+      },
+      {
+        ...DAWIT,
+        am: '"መስቀል" ማለት በግዕዝም በአማርኛም "ክሮስ" ማለት ነው፤ በዓሉ የተሰየመው እውነተኛው መስቀል የተገኘበትን ቀን ለማሰብ ነው።',
+        en: 'Meskel means "cross" in both Ge\'ez and Amharic; the holiday is named to commemorate the day the True Cross was found.',
+      },
+      { ...SARA, am: "እውነተኛው መስቀል ምንድን ነው?", en: "What is the True Cross?" },
+      {
+        ...DAWIT,
+        am: "ኢየሱስ ክርስቶስ የተሰቀለበት መስቀል ነው፣ ይህም ከሞቱ በኋላ ለዘመናት ተደብቆ ቆይቷል።",
+        en: "It's the cross Jesus Christ was crucified on, which remained hidden for centuries after his death.",
+      },
+      { ...SARA, am: "እንዴት ተገኘ ታዲያ?", en: "So how was it found, then?" },
+      {
+        ...DAWIT,
+        am: "እንደ ትውፊቱ፣ ንግሥት ዕሌኒ የሮም ንጉሥ ቆስጠንጢኖስ እናት ስትሆን፣ መስቀሉን ለማግኘት ወደ ኢየሩሳሌም ተጓዘች።",
+        en: "According to tradition, Queen Helena, mother of the Roman emperor Constantine, traveled to Jerusalem to find the cross.",
+      },
+      { ...SARA, am: "አገኘችውስ በቀላሉ?", en: "Did she find it easily?" },
+      {
+        ...DAWIT,
+        am: "አይደለም፣ ቦታው ስለተረሳ ብዙ ተቸገረች፤ በመጨረሻም እግዚአብሔርን ለመንገድ ጸለየች፣ ዕጣንም አጨሰች።",
+        en: "No, since the location had been forgotten, she struggled a lot; finally she prayed to God for guidance and burned incense.",
+      },
+      { ...SARA, am: "ዕጣኑ ምን አደረገ?", en: "What did the incense do?" },
+      {
+        ...DAWIT,
+        am: "ጭሱ ወደ ሰማይ ወጣ፣ ከዚያም ተመልሶ ወደ አንድ ቦታ ጠቆመ፤ በዚያ ቦታ ቆፍረው መስቀሉን አገኙት።",
+        en: "The smoke rose to the sky, then turned back and pointed to a spot; they dug there and found the cross.",
+      },
+      {
+        ...SARA,
+        am: "እንዴት ያለ ድንቅ ታሪክ ነው! ኢትዮጵያውያንስ በዓሉን እንዴት ያከብራሉ?",
+        en: "What a wonderful story! How do Ethiopians celebrate the holiday?",
+      },
+      {
+        ...DAWIT,
+        am: "ዋናው ሥነ ሥርዓት \"ደመራ\" ይባላል፤ ትልቅ የእንጨት ክምር በአደባባይ ተሰብስቦ ይቃጠላል፣ ብዙውን ጊዜም በአደይ አበባ ያጌጣል።",
+        en: 'The main ceremony is called "Demera"; a large pile of wood is gathered in a public square and burned, often decorated with Meskel daisies.',
+      },
+      {
+        ...SARA,
+        am: "ደመራው መቼ ነው የሚቃጠለው?",
+        en: "When is the Demera lit?",
+      },
+      {
+        ...DAWIT,
+        am: "መስከረም አስራ ስድስት ምሽት ላይ ይቃጠላል፣ በዋዜማ ማለት ነው፤ ካህናት እየዘመሩ በችቦ እየመሩ ያከብራሉ።",
+        en: "It's lit on the evening of Meskerem 16, the eve; priests lead the celebration singing hymns with torches.",
+      },
+      {
+        ...SARA,
+        am: "በደመራው ላይ ምን ይደረጋል ከዚያ በኋላ?",
+        en: "What happens with the Demera after that?",
+      },
+      {
+        ...DAWIT,
+        am: "ሰዎች እሳቱ የሚወድቅበትን አቅጣጫ ይመለከታሉ፣ ለቀጣዩ ዓመት በረከትን ያመለክታል ብለው ያምናሉ፤ በማግስቱም አመዱን ይመረምራሉ።",
+        en: "People watch the direction the fire falls, believing it signals blessing for the coming year; the next day they also examine the ashes.",
+      },
+      {
+        ...SARA,
+        am: "ይህ በዓል በዓለም አቀፍ ደረጃ የታወቀ ነው ትላለህ?",
+        en: "Is this holiday known internationally, would you say?",
+      },
+      {
+        ...DAWIT,
+        am: "አዎ በትክክል! ዩኔስኮ እ.ኤ.አ. በ2013 የደመራን በዓል የሰው ልጅ የማይዳሰስ ባህላዊ ቅርስ ብሎ መዝግቦታል።",
+        en: "Yes, exactly! UNESCO registered the Demera festival as an Intangible Cultural Heritage of Humanity in 2013.",
+      },
+      {
+        ...SARA,
+        am: "ዋው! ሌላ ስለ መስቀሉ የምናውቀው ነገር አለ?",
+        en: "Wow! Is there anything else we know about the cross?",
+      },
+      {
+        ...DAWIT,
+        am: "እንደ ትውፊቱ፣ የመስቀሉ አንድ ቁራጭ ወደ ኢትዮጵያ መጥቶ በግሸን ደብረ ከርቤ ገዳም ተቀምጧል፣ ይህም በንጉሥ ዳዊት ዘመን እንደሆነ ይነገራል።",
+        en: "According to tradition, a piece of the cross came to Ethiopia and is kept at Gishen Debre Kerbe monastery, said to be from the time of Emperor Dawit.",
+      },
+      {
+        ...DAWIT,
+        am: "ያ ንጉሥ ዳዊት ይባላል፣ ልክ እንደ እኔ ስም!",
+        en: "That king is called Dawit, just like my name!",
+      },
+      {
+        ...SARA,
+        am: "እንዴት ያለ አጋጣሚ ነው! ልብሶቻችንስ ምን ይመስላሉ በዓሉ ቀን?",
+        en: "What a coincidence! What do our clothes look like on the holiday?",
+      },
+      {
+        ...DAWIT,
+        am: "ነጭ የባህል ልብስ እንለብሳለን፣ ካህናቱም ደማቅ ቀለም ያላቸውን ልብሶች ለብሰው ጃንጥላ ይይዛሉ።",
+        en: "We wear white traditional clothes, and the priests wear brightly colored vestments and carry ceremonial umbrellas.",
+      },
+      { ...SARA, am: "ከቤተሰብ ጋርስ ምን ይደረጋል?", en: "What's done with family?" },
+      {
+        ...DAWIT,
+        am: "ቤተሰብ ተሰብስቦ ደመራውን ለማየት አብረው ይሄዳሉ፣ ከዚያም ልዩ ምግብ ይበላሉ፣ ዘፈንና ጭፈራም ይኖራል።",
+        en: "Family gathers and goes together to watch the Demera, then eats special food, and there's singing and dancing.",
+      },
+      {
+        ...SARA,
+        am: "በጣም አስደሳች እና ትርጉም ያለው በዓል ነው! ብዙ ተምሬያለሁ ዳዊት፣ አመሰግናለሁ።",
+        en: "This is such a joyful and meaningful holiday! I learned a lot, Dawit, thank you.",
+      },
+      {
+        ...DAWIT,
+        am: "እኔም ደስ ብሎኛል ላካፍልሽ! በሚቀጥለው ዓመትም አብረን እናከብረዋለን።",
+        en: "I'm happy I could share it with you! We'll celebrate it together next year too.",
+      },
+    ],
+    questions: [
+      {
+        prompt: "'መስቀል' የሚለው ቃል ምን ማለት ነው?",
+        correct: "ክሮስ",
+        options: ["ክሮስ", "አበባ", "እሳት", "ብርሃን"],
+      },
+      {
+        prompt: "እውነተኛው መስቀል ማን ላይ ጥቅም ላይ ውሏል?",
+        correct: "ኢየሱስ ክርስቶስ",
+        options: ["ኢየሱስ ክርስቶስ", "ንጉሥ ሰሎሞን", "ቅዱስ ዮሐንስ", "ንግሥት ሳባ"],
+      },
+      {
+        prompt: "መስቀሉን ፈልጋ ወደ ኢየሩሳሌም የተጓዘችው ማን ናት?",
+        correct: "ንግሥት ዕሌኒ",
+        options: ["ንግሥት ዕሌኒ", "ንግሥት ሳባ", "ንግሥት ዓለም", "ንግሥት ማርያም"],
+      },
+      {
+        prompt: "ንግሥት ዕሌኒ መስቀሉን ለማግኘት ምን አደረገች?",
+        correct: "ጸለየች እና ዕጣን አጨሰች",
+        options: ["ጸለየች እና ዕጣን አጨሰች", "ወታደር ላከች", "ገንዘብ ከፈለች", "ምንም አላደረገችም"],
+      },
+      {
+        prompt: "ዋናው የመስቀል ሥነ ሥርዓት ምን ይባላል?",
+        correct: "ደመራ",
+        options: ["ደመራ", "ጥምቀት", "እንቁጣጣሽ", "ገና"],
+      },
+      {
+        prompt: "ደመራው የሚቃጠለው መቼ ነው?",
+        correct: "መስከረም አስራ ስድስት ምሽት",
+        options: [
+          "መስከረም አስራ ስድስት ምሽት",
+          "ጥር አስራ አንድ",
+          "መስከረም አንድ",
+          "ጳጉሜ አንድ",
+        ],
+      },
+      {
+        prompt: "ሰዎች ከደመራው እሳት ምንን ይመለከታሉ?",
+        correct: "እሳቱ የሚወድቅበትን አቅጣጫ",
+        options: [
+          "እሳቱ የሚወድቅበትን አቅጣጫ",
+          "የእንጨቱን ብዛት",
+          "የጭሱን ቀለም",
+          "የካህናቱን ቁጥር",
+        ],
+      },
+      {
+        prompt: "ዩኔስኮ የደመራን በዓል በምን መዝግቦታል?",
+        correct: "የማይዳሰስ ባህላዊ ቅርስ",
+        options: ["የማይዳሰስ ባህላዊ ቅርስ", "የስፖርት ውድድር", "የምግብ በዓል", "ምንም"],
+      },
+      {
+        prompt: "የመስቀሉ ቁራጭ በኢትዮጵያ የት ይገኛል ተብሎ ይታመናል?",
+        correct: "ግሸን ደብረ ከርቤ",
+        options: ["ግሸን ደብረ ከርቤ", "አክሱም ጽዮን", "ላሊበላ", "ደብረ ዳሞ"],
+      },
+      {
+        prompt: "በበዓሉ ቀን ሰዎች ምን ዓይነት ልብስ ይለብሳሉ?",
+        correct: "ነጭ",
+        options: ["ነጭ", "ጥቁር", "ቀይ", "ሰማያዊ"],
+      },
+      {
+        prompt: "ካህናቱ ከሌላው ልብስ በተጨማሪ ምን ይይዛሉ?",
+        correct: "ጃንጥላ",
+        options: ["ጃንጥላ", "ኳስ", "ጃኬት", "ቦርሳ"],
+      },
+    ],
+  },
 ];
