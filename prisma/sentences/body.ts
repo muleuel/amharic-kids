@@ -10,7 +10,7 @@ export const BODY: SentenceLessonEntry = {
       title: "Meet the body words",
       titleAm: "የሰውነት ክፍሎች",
       explanation:
-        "These nouns (ስም) name parts of the body. Tap 🔊 to hear each one. In this lesson we learn to say 'my eye', 'I see with my eyes', 'my head hurts' and how to give simple commands.",
+        "እነዚህ ስሞች የሰውነት ክፍሎችን ይጠራሉ። እያንዳንዱን ለመስማት 🔊 ን ንኩ። በዚህ ትምህርት «አይኔ»፣ «በአይኔ አያለሁ»፣ «ራሴ ያመኛል» እንዴት እንደምንል እንዲሁም ቀላል ትእዛዞችን መስጠት እንማራለን።",
       examples: [
         { am: "ራስ", en: "head 🗣️" },
         { am: "አይን", en: "eye 👁️" },
@@ -26,7 +26,7 @@ export const BODY: SentenceLessonEntry = {
       title: "My, your, his, her",
       titleAm: "የባለቤትነት ቅጥያዎች",
       explanation:
-        "To talk about YOUR body, attach a small ending to the noun: -ዬ / -ኤ = my, -ህ = your (to a boy), -ሽ = your (to a girl), -ው = his, -ዋ = her. So አይን (eye) becomes አይኔ (my eye), አይንህ (your eye), አይንሽ, አይኑ (his eye), አይኗ (her eye).",
+        "ስለ ራሳችን አካል ለመናገር ከስሙ ጋር ትንሽ ቅጥያ እንጨምራለን፦ «ዬ/ኤ» = የእኔ፣ «ህ» = የአንተ (ለወንድ)፣ «ሽ» = የአንቺ (ለሴት)፣ «ው» = የእሱ፣ «ዋ» = የእሷ። ስለዚህ አይን → አይኔ፣ አይንህ፣ አይንሽ፣ አይኑ፣ አይኗ።",
       examples: [
         { am: "ራሴ", en: "my head" },
         { am: "አይኔ", en: "my eye" },
@@ -45,8 +45,8 @@ export const BODY: SentenceLessonEntry = {
       titleAm: "ቅጽል + ስም",
       formula: "ስም + ቅጽል + ነው",
       explanation:
-        "Describing words go before the noun in a phrase (ረጅም ጸጉር = long hair). In a sentence, say the noun first, the describing word second and ነው last. For 'many' parts add -ች / -ዎች: አይን → አይኖች (eyes), እጅ → እጆች (hands), ጆሮ → ጆሮዎች (ears).",
-      tip: "ረጅም = long / tall · አጭር = short · ጥቁር = black · ንጹህ = clean · ቆሻሻ = dirty.",
+        "በሐረግ ውስጥ ቅጽል ከስሙ በፊት ይመጣል (ረጅም ጸጉር)። በዐረፍተ ነገር ውስጥ ደግሞ ስሙን፣ ቀጥሎ ቅጽሉን፣ በመጨረሻ «ነው»ን እንናገራለን። ብዙ ክፍሎችን ለመግለጽ «ች» ወይም «ዎች» እንጨምራለን፦ አይን → አይኖች፣ እጅ → እጆች፣ ጆሮ → ጆሮዎች።",
+      tip: "ረጅም · አጭር · ጥቁር · ንጹህ · ቆሻሻ — የሰውነት ክፍሎችን ለመግለጽ የሚጠቅሙ ቅጽሎች ናቸው።",
       examples: [
         {
           am: "ረጅም ጸጉር",
@@ -85,7 +85,7 @@ export const BODY: SentenceLessonEntry = {
       titleAm: "አለኝ ፣ አሉኝ",
       formula: "ቁጥር + ስም + አሉኝ",
       explanation:
-        "To say what you have, use አለኝ for ONE thing and አሉኝ for MORE than one. Put the number first: አንድ (one), ሁለት (two).",
+        "ያለንን ነገር ለመናገር ለአንድ ነገር «አለኝ»፣ ከአንድ በላይ ለሆኑ ነገሮች ደግሞ «አሉኝ» እንጠቀማለን። ቁጥሩን በመጀመሪያ እናስቀምጣለን፦ አንድ፣ ሁለት።",
       examples: [
         {
           am: "ሁለት አይኖች አሉኝ።",
@@ -113,7 +113,7 @@ export const BODY: SentenceLessonEntry = {
       titleAm: "በ + የሰውነት ክፍል",
       formula: "በ + የሰውነት ክፍል + ግስ",
       explanation:
-        "The little word በ attached to the FRONT of a noun means 'with' or 'by means of'. It tells us which body part does the job: በአይኔ (with my eye), በጆሮዬ (with my ear). The verb is still last.",
+        "ከስም ፊት የሚጣበቀው «በ» ማለት «በመጠቀም» ማለት ነው። የትኛው የሰውነት ክፍል ሥራውን እንደሚሠራ ይነግረናል፦ በአይኔ፣ በጆሮዬ። ግሱ አሁንም መጨረሻ ላይ ነው።",
       examples: [
         {
           am: "በአይኔ አያለሁ።",
@@ -152,7 +152,7 @@ export const BODY: SentenceLessonEntry = {
       titleAm: "ባለቤት + ግስ",
       formula: "ባለቤት + ግስ",
       explanation:
-        "A body part can be the subject of a sentence. For 'he / it' the verb starts with ይ- and ends with -ል.",
+        "የሰውነት ክፍል የዐረፍተ ነገር ባለቤት ሊሆን ይችላል። ለ«እሱ» ወይም ለአንድ ነገር ግሱ በ«ይ» ይጀምርና በ«ል» ይጨርሳል።",
       examples: [
         {
           am: "አይኔ ያያል።",
@@ -181,7 +181,7 @@ export const BODY: SentenceLessonEntry = {
       titleAm: "ተሳቢ + ግስ",
       formula: "ባለቤት(ን) + ግስ",
       explanation:
-        "When we do something to a body part that belongs to a known person, we add the object ending -ን: እጄን (my hand). The verb says 'I did' with an ending -ሁ or -ኩ: ታጠብኩ (I washed), አነሳሁ (I raised).",
+        "የአንድ የታወቀ ሰው የሰውነት ክፍል ላይ አንድ ነገር ስናደርግ «ን» ቅጥያ እንጨምራለን፦ እጄን። «ሁ» ወይም «ኩ» የሚሉ የግስ መጨረሻዎች «እኔ አደረግሁ» ማለት ናቸው፦ ታጠብኩ፣ አነሳሁ።",
       examples: [
         {
           am: "እጄን ታጠብኩ።",
@@ -214,8 +214,8 @@ export const BODY: SentenceLessonEntry = {
       title: "Giving commands",
       titleAm: "ትእዛዝ",
       explanation:
-        "A command (ትእዛዝ) is a short sentence with the object ending -ን and the verb in its command form. The command changes for who you are talking to: a boy, a girl, or many people.",
-      tip: "አንሳ (boy) · አንሺ (girl) · አንሱ (many) — all mean 'raise'. ታጠብ (boy) · ታጠቢ (girl) = 'wash'.",
+        "ትእዛዝ አጭር ዐረፍተ ነገር ነው፤ ተሳቢው «ን» ቅጥያ አለው፣ ግሱም በትእዛዝ ቅርጽ ይመጣል። ትእዛዙ ለወንድ፣ ለሴት ወይም ለብዙ ሰዎች እንደሆነ ይለወጣል።",
+      tip: "አንሳ (ለወንድ) · አንሺ (ለሴት) · አንሱ (ለብዙ) — ሦስቱም ተመሳሳይ ትርጉም አላቸው፤ የሚለያዩት በሚነገረው ሰው ነው። ታጠብ (ለወንድ) · ታጠቢ (ለሴት)።",
       examples: [
         {
           am: "እጅህን አንሳ።",
@@ -243,7 +243,7 @@ export const BODY: SentenceLessonEntry = {
       titleAm: "ያመኛል",
       formula: "የሰውነት ክፍል + ያመኛል",
       explanation:
-        "Amharic says 'my head hurts me': the body part is the subject, and the verb ያመኛል already contains the word 'me' (-ኝ). To ask a boy what hurts, say ምኑ ያምሃል? ('what hurts you?').",
+        "አማርኛ «ራሴ ያመኛል» ይላል፦ የሰውነት ክፍሉ ባለቤት ነው፤ «ያመኛል» የሚለው ግስ «እኔን» የሚለውን «ኝ» አስቀድሞ በውስጡ ይዟል። ወንድን ምን እንደሚያመው ለመጠየቅ «ምኑ ያምሃል?» እንላለን።",
       examples: [
         {
           am: "ራሴ ያመኛል።",
@@ -272,7 +272,7 @@ export const BODY: SentenceLessonEntry = {
       title: "Asking questions",
       titleAm: "ጥያቄ",
       explanation:
-        "ስንት means 'how many' and ምን means 'what'. To ask 'with what?' put በ in front of ምን: በምን. Then answer with the matching body part.",
+        "«ስንት» ስለ ብዛት፣ «ምን» ደግሞ ስለ ነገር ይጠይቃል። «በምን?» ለማለት «በ»ን ከ«ምን» ፊት እናስቀምጣለን። ከዚያ በተመጣጣኙ የሰውነት ክፍል እንመልሳለን።",
       examples: [
         { am: "ስንት አይኖች አሉህ?", en: "How many eyes do you have? (to a boy)" },
         { am: "ሁለት አይኖች አሉኝ።", en: "(Answer) I have two eyes." },
@@ -286,7 +286,7 @@ export const BODY: SentenceLessonEntry = {
       title: "Saying 'not'",
       titleAm: "አሉታዊ አረፍተ ነገር",
       explanation:
-        "'I do not …' is made with አል- … -ም at the front and end of the verb: አያለሁ → አላይም (I do not see), እሰማለሁ → አልሰማም (I do not hear). It is fun to say what you do NOT do with a body part — then say what you DO!",
+        "«አላደርግም» ለማለት ግሱ ፊት «አል» መጨረሻ ላይ «ም» እንጨምራለን፦ አያለሁ → አላይም፣ እሰማለሁ → አልሰማም። በአንድ የሰውነት ክፍል የማናደርገውን መናገርና ከዚያ የምናደርገውን መናገር አስደሳች ነው!",
       examples: [
         {
           am: "ጸጉሬ አጭር አይደለም።",
@@ -318,7 +318,7 @@ export const BODY: SentenceLessonEntry = {
       title: "Joining ideas",
       titleAm: "ማያያዣ ቃላት",
       explanation:
-        "The ending -ና joins two body parts: አይኔና ጆሮዬ (my eye and my ear). The ending -ም at the end of a word means 'also'. A semicolon ፤ joins two sentences that go together.",
+        "«ና» ቅጥያ ሁለት የሰውነት ክፍሎችን ያገናኛል፦ አይኔና ጆሮዬ። በቃል መጨረሻ ላይ ያለው «ም» «ደግሞ» ማለት ነው። ድርብ ሰረዝ «፤» የተያያዙ ሁለት ዐረፍተ ነገሮችን ያገናኛል።",
       examples: [
         {
           am: "አይኔና ጆሮዬ ጤናማ ናቸው።",
@@ -335,7 +335,7 @@ export const BODY: SentenceLessonEntry = {
       title: "Put it together: my body",
       titleAm: "አንቀጽ እንጻፍ",
       explanation:
-        "Here is a short paragraph about the body. Each pair of sentences says WHAT I have, then what I DO with it. Try writing your own about your hands and feet!",
+        "ይህ ስለ ሰውነት የተጻፈ አጭር አንቀጽ ነው። እያንዳንዱ ጥንድ ዐረፍተ ነገር መጀመሪያ ምን እንዳለኝ፣ ቀጥሎ በእሱ ምን እንደማደርግ ይናገራል። ስለ እጆቻችሁና እግሮቻችሁ የራሳችሁን ለመጻፍ ሞክሩ!",
       examples: [
         { am: "ሁለት አይኖች አሉኝ።", en: "(1) I have two eyes." },
         { am: "በአይኔ አያለሁ።", en: "(2) I see with my eyes." },

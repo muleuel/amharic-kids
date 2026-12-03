@@ -10,7 +10,7 @@ export const FOOD: SentenceLessonEntry = {
       title: "Meet the food words",
       titleAm: "የምግብ ስሞች",
       explanation:
-        "These nouns (ስም) name things we eat and drink. Tap 🔊 to hear each one. In this lesson you will learn to say what you eat, drink, like and want — and to ask politely for food.",
+        "እነዚህ ስሞች የምንበላቸውንና የምንጠጣቸውን ነገሮች ይጠራሉ። እያንዳንዱን ለመስማት 🔊 ን ንኩ። በዚህ ትምህርት የምንበላውን፣ የምንጠጣውን፣ የምንወደውንና የምንፈልገውን መናገር እንዲሁም ምግብ በትህትና መጠየቅ እንማራለን።",
       examples: [
         { am: "ዳቦ", en: "bread 🍞" },
         { am: "ውሃ", en: "water 💧" },
@@ -27,7 +27,7 @@ export const FOOD: SentenceLessonEntry = {
       titleAm: "ቅጽል + ስም",
       formula: "ቅጽል + ስም",
       explanation:
-        "Describing words (ቅጽል) tell us about taste and temperature. They come BEFORE the noun: ጣፋጭ (sweet / tasty), ትኩስ (fresh / hot), ቀዝቃዛ (cold), ጎምዛዛ (sour).",
+        "ቅጽሎች ስለ ጣዕምና ስለ ሙቀት ይነግሩናል። ከስሙ በፊት ይመጣሉ፦ ጣፋጭ፣ ትኩስ፣ ቀዝቃዛ፣ ጎምዛዛ።",
       examples: [
         {
           am: "ጣፋጭ ማር",
@@ -56,7 +56,7 @@ export const FOOD: SentenceLessonEntry = {
       titleAm: "ይህ … ነው",
       formula: "ስም + ቅጽል + ነው",
       explanation:
-        "To name a food, say ይህ + noun + ነው. To describe it, say the noun, then the describing word, then ነው. The little word ነው comes last.",
+        "ምግብን ለመጥራት «ይህ + ስም + ነው» እንላለን። ለመግለጽ ደግሞ መጀመሪያ ስሙን፣ ቀጥሎ ቅጽሉን፣ በመጨረሻ «ነው»ን እንናገራለን። «ነው» ሁልጊዜ መጨረሻ ላይ ይመጣል።",
       examples: [
         {
           am: "ይህ ዳቦ ነው።",
@@ -90,8 +90,8 @@ export const FOOD: SentenceLessonEntry = {
       titleAm: "እበላለሁ ፣ እጠጣለሁ",
       formula: "ተሳቢ + ግስ",
       explanation:
-        "Verbs change depending on WHO does the action. Look at how መብላት (to eat) changes — the beginning and the ending both change. The verb is always LAST, with the thing eaten right before it.",
-      tip: "እ-…-ለሁ = I · ት-…-ለህ = you (boy) · ት-…-ያለሽ = you (girl) · ይ-…-ል = he · ት-…-ለች = she · እን-…-ለን = we · ይ-…-ሉ = they.",
+        "ግሶች ድርጊቱን በሚፈጽመው ሰው መሠረት ይለወጣሉ። «መብላት» ሲለወጥ ተመልከቱ — ጅማሬውም መጨረሻውም ይቀየራል። ግሱ ሁልጊዜ መጨረሻ ላይ ነው፤ የሚበላው ነገር ደግሞ ከግሱ በፊት ይቀመጣል።",
+      tip: "«እ…ለሁ» = እኔ · «ት…ለህ» = አንተ · «ት…ለሽ» = አንቺ · «ይ…ል» = እሱ · «ት…ለች» = እሷ · «እን…ለን» = እኛ · «ይ…ሉ» = እነሱ።",
       examples: [
         {
           am: "እኔ ዳቦ እበላለሁ።",
@@ -139,7 +139,7 @@ export const FOOD: SentenceLessonEntry = {
       title: "Likes and dislikes",
       titleAm: "እወዳለሁ ፣ አልወድም",
       explanation:
-        "The verb መውደድ means 'to like / love'. I like = እወዳለሁ, I do not like = አልወድም, he does not like = አይወድም, do you like (boy)? = ትወዳለህ?, she likes = ትወዳለች.",
+        "«መውደድ» የሚለው ግስ እንዲህ ይለወጣል፦ እወዳለሁ (እኔ)፣ አልወድም (እኔ አልወድም)፣ አይወድም (እሱ አይወድም)፣ ትወዳለህ? (አንተ?)፣ ትወዳለች (እሷ)።",
       examples: [
         {
           am: "ሙዝ እወዳለሁ።",
@@ -172,7 +172,7 @@ export const FOOD: SentenceLessonEntry = {
       titleAm: "ቁጥር + ስም",
       formula: "ቁጥር + ስም + ግስ",
       explanation:
-        "To say how many, put the number BEFORE the noun, and keep the noun in its simple form: አንድ (one), ሁለት (two), ሦስት (three), አራት (four), አምስት (five).",
+        "«ስንት» ለማለት ቁጥሩን ከስሙ በፊት እናስቀምጣለን፤ ስሙም በነጠላ ቅርጹ ይቆያል፦ አንድ፣ ሁለት፣ ሦስት፣ አራት፣ አምስት።",
       examples: [
         { am: "አንድ ሙዝ", en: "one banana" },
         { am: "ሁለት ፖም", en: "two apples" },
@@ -193,7 +193,7 @@ export const FOOD: SentenceLessonEntry = {
       title: "Asking about food",
       titleAm: "ጥያቄ",
       explanation:
-        "ምን means 'what'. Put it where the answer would go, and the verb stays last. Use እፈልጋለሁ for 'I want' and ትፈልጋለህ for 'do you want?' (to a boy).",
+        "«ምን» ስለ ነገር መጠየቂያ ነው። መልሱ በሚገባበት ቦታ እናስቀምጠዋለን፤ ግሱም መጨረሻ ላይ ይቆያል። «እፈልጋለሁ» የሚለው ግስ መፈለግን ያሳያል፤ ወንድን ለመጠየቅ «ትፈልጋለህ?» እንላለን።",
       examples: [
         { am: "ምን ትበላለህ?", en: "What do you eat? (to a boy)" },
         { am: "ዳቦ እበላለሁ።", en: "(Answer) I eat bread." },
@@ -211,8 +211,8 @@ export const FOOD: SentenceLessonEntry = {
       title: "Asking politely",
       titleAm: "በአክብሮት መጠየቅ",
       explanation:
-        "To ask for something politely, start with እባክህ ('please', to a boy) or እባክሽ (to a girl). Then give the command: ስጠኝ means 'give me' (boy), ስጪኝ means 'give me' (girl). To say 'thank you' we say አመሰግናለሁ.",
-      tip: "Commands for eating: ብላ (eat, boy) · ብዪ (eat, girl) · ጠጣ (drink, boy) · ጠጪ (drink, girl).",
+        "አንድ ነገር በትህትና ለመጠየቅ በ«እባክህ» (ለወንድ) ወይም በ«እባክሽ» (ለሴት) እንጀምራለን። ከዚያ ትእዛዙን እንናገራለን፦ «ስጠኝ» (ለወንድ) ወይም «ስጪኝ» (ለሴት)። ምስጋና ለመግለጽ ደግሞ «አመሰግናለሁ» እንላለን።",
+      tip: "የመብላትና የመጠጣት ትእዛዞች፦ ብላ (ለወንድ) · ብዪ (ለሴት) · ጠጣ (ለወንድ) · ጠጪ (ለሴት)።",
       examples: [
         {
           am: "እባክህ ውሃ ስጠኝ።",
@@ -233,7 +233,7 @@ export const FOOD: SentenceLessonEntry = {
       title: "What I ate: the past",
       titleAm: "ያለፈ ጊዜ",
       explanation:
-        "For things that already happened, the verb changes. 'I ate' = በላሁ, 'I drank' = ጠጣሁ. For others: እሱ በላ (he ate), እሷ በላች (she ate). Add time words like ዛሬ ጠዋት (this morning) and ትናንት (yesterday).",
+        "ቀደም ብለው ለተከናወኑ ነገሮች ግሱ ይለወጣል። እኔ በላሁ፣ ጠጣሁ እላለሁ፤ ለሌሎች ደግሞ፦ እሱ በላ፣ እሷ በላች። «ዛሬ ጠዋት» እና «ትናንት» የመሳሰሉ የጊዜ ቃላትን መጨመር እንችላለን።",
       examples: [
         {
           am: "ትናንት ሙዝ በላሁ።",
@@ -261,7 +261,7 @@ export const FOOD: SentenceLessonEntry = {
       title: "Saying 'not'",
       titleAm: "አሉታዊ አረፍተ ነገር",
       explanation:
-        "For 'I do not …' put አል- at the front of the verb and -ም at the end: እጠጣለሁ → አልጠጣም (I do not drink), እበላለሁ → አልበላም (I do not eat). For 'is not' we say አይደለም.",
+        "«አላደርግም» ለማለት ግሱ ፊት «አል» መጨረሻ ላይ «ም» እንጨምራለን፦ እጠጣለሁ → አልጠጣም፣ እበላለሁ → አልበላም። «ነው»ን ለመካድ ደግሞ «አይደለም» እንላለን።",
       examples: [
         {
           am: "ወተት አልጠጣም።",
@@ -284,7 +284,7 @@ export const FOOD: SentenceLessonEntry = {
       title: "Joining and giving reasons",
       titleAm: "ማያያዣ ቃላት",
       explanation:
-        "Join two foods with the ending -ና (ዳቦና ወተት = bread and milk). Use ወይስ for 'or' in a question. To give a reason, say a sentence, then ፤ and ምክንያቱም ('because') followed by the reason.",
+        "ሁለት ምግቦችን በ«ና» ቅጥያ እናገናኛለን (ዳቦና ወተት)። በጥያቄ ውስጥ «ወይስ» ምርጫን ያሳያል። ምክንያት ለመስጠት ደግሞ አንድ ዐረፍተ ነገር ተናግረን «፤» ካደረግን በኋላ «ምክንያቱም» ብለን ምክንያቱን እንናገራለን።",
       examples: [
         {
           am: "ዳቦና ወተት እወዳለሁ።",
@@ -299,8 +299,8 @@ export const FOOD: SentenceLessonEntry = {
       title: "Put it together: breakfast",
       titleAm: "አንቀጽ እንጻፍ",
       explanation:
-        "Here is a short paragraph about breakfast (ቁርስ). Notice how it uses the past tense, a list, 'also' (-ም at the end of a word) and a describing sentence at the end.",
-      tip: "The little ending -ም also means 'also': ወተትም ጠጣሁ = 'I also drank milk.'",
+        "ይህ ስለ ቁርስ የተጻፈ አጭር አንቀጽ ነው። ያለፈ ጊዜን፣ ዝርዝርን፣ «ደግሞ» የሚለውን የ«ም» ቅጥያ፣ እና በመጨረሻ የሚገልጽ ዐረፍተ ነገርን እንዴት እንደሚጠቀም ተመልከቱ።",
+      tip: "«ም» ቅጥያ «ደግሞ» ማለት ነው፦ «ወተትም ጠጣሁ» ማለት «ወተት ደግሞ ጠጣሁ» ማለት ነው።",
       examples: [
         { am: "ዛሬ ጠዋት ቁርስ በላሁ።", en: "(1) This morning I ate breakfast." },
         { am: "ዳቦ እና እንቁላል በላሁ።", en: "(2) I ate bread and an egg." },

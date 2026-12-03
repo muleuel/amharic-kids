@@ -10,7 +10,7 @@ export const FAMILY: SentenceLessonEntry = {
       title: "Meet the family words",
       titleAm: "የቤተሰብ ስሞች",
       explanation:
-        "These nouns (ስም) name the people in a family. Tap 🔊 to hear each one. In this lesson we learn how to say 'my mother', 'your brother', 'I have a sister' and how to build whole sentences about family.",
+        "እነዚህ ስሞች የቤተሰብ አባላትን ይጠራሉ። እያንዳንዱን ለመስማት 🔊 ን ንኩ። በዚህ ትምህርት «እናቴ»፣ «ወንድምህ»፣ «እህት አለኝ» እንዴት እንደምንል እንማራለን፤ ስለ ቤተሰብም ሙሉ ዐረፍተ ነገሮችን እንሠራለን።",
       examples: [
         { am: "እናት", en: "mother 👩" },
         { am: "አባት", en: "father 👨" },
@@ -26,8 +26,8 @@ export const FAMILY: SentenceLessonEntry = {
       title: "My, your, his, her",
       titleAm: "የባለቤትነት ቅጥያዎች",
       explanation:
-        "Amharic does not use separate words for 'my', 'your', 'his' and 'her'. Instead a small ending is attached to the noun: እናት (mother) → እናቴ (my mother), እናትህ (your mother — to a boy), እናትሽ (your mother — to a girl), እናቱ (his mother), እናቷ (her mother), እናታችን (our mother).",
-      tip: "Endings: -ዬ / -ኤ = my · -ህ = your (boy) · -ሽ = your (girl) · -ው = his · -ዋ = her · -ችን = our.",
+        "ስለ ራሳችን፣ ስለ ሌላ ሰውና ስለ እሱ ወይም እሷ ለመናገር ከስሙ ጋር ትንሽ ቅጥያ እንጨምራለን፦ እናት → እናቴ (የእኔ)፣ እናትህ (የአንተ — ለወንድ)፣ እናትሽ (የአንቺ — ለሴት)፣ እናቱ (የእሱ)፣ እናቷ (የእሷ)፣ እናታችን (የእኛ)።",
+      tip: "ቅጥያዎቹ፦ «ዬ/ኤ» = የእኔ · «ህ» = የአንተ · «ሽ» = የአንቺ · «ው» = የእሱ · «ዋ» = የእሷ · «ችን» = የእኛ።",
       examples: [
         { am: "እናቴ", en: "my mother" },
         { am: "አባትህ", en: "your father (to a boy)" },
@@ -41,8 +41,8 @@ export const FAMILY: SentenceLessonEntry = {
       title: "Who is who? Pronouns and 'to be'",
       titleAm: "እኔ ፣ አንተ ፣ እሱ…",
       explanation:
-        "Pronouns replace names: እኔ (I), አንተ (you — boy), አንቺ (you — girl), እሱ (he), እሷ (she), እኛ (we), እነሱ (they). The word 'is/am/are' changes with each one, and it stays at the END of the sentence.",
-      tip: "ነኝ (I am) · ነህ (you are, boy) · ነሽ (you are, girl) · ነው (he is) · ናት (she is) · ነን (we are) · ናቸው (they are).",
+        "ተውላጠ ስም በስም ምትክ ይገባል፦ እኔ፣ አንተ (ለወንድ)፣ አንቺ (ለሴት)፣ እሱ፣ እሷ፣ እኛ፣ እነሱ። «መሆን»ን የሚያሳየው ቃልም ከእያንዳንዳቸው ጋር ይለወጣል፤ ሁልጊዜም በዐረፍተ ነገሩ መጨረሻ ላይ ይቀመጣል።",
+      tip: "ነኝ (እኔ) · ነህ (አንተ) · ነሽ (አንቺ) · ነው (እሱ) · ናት (እሷ) · ነን (እኛ) · ናቸው (እነሱ)።",
       examples: [
         {
           am: "እኔ ተማሪ ነኝ።",
@@ -86,7 +86,7 @@ export const FAMILY: SentenceLessonEntry = {
       titleAm: "ማስተዋወቅ",
       formula: "ይህ + የባለቤትነት ስም + ነው",
       explanation:
-        "Now we combine the endings with ነው / ናት to introduce people. Use ይህ … ነው for a boy or man and ይህች … ናት for a girl or woman. To give your name, say ስሜ … ነው ('my name is …').",
+        "አሁን ቅጥያዎቹን ከ«ነው» / «ናት» ጋር በማጣመር ሰዎችን እናስተዋውቃለን። ለወንድ «ይህ … ነው»፣ ለሴት ደግሞ «ይህች … ናት» እንላለን። ስማችንን ለመናገር «ስሜ … ነው» እንላለን።",
       examples: [
         {
           am: "ስሜ ሳራ ነው።",
@@ -120,8 +120,8 @@ export const FAMILY: SentenceLessonEntry = {
       titleAm: "አለኝ",
       formula: "ስም + አለኝ",
       explanation:
-        "Amharic says 'have' with the word አለ plus an ending that shows WHO has: አለኝ (I have), አለህ (you have — boy), አለሽ (you have — girl), አለው (he has), አላት (she has), አለን (we have), አላቸው (they have). When the things are many, use አሉ…: አሉኝ.",
-      tip: "To say 'I don't have', use የለኝም: ወንድም የለኝም። (I don't have a brother.)",
+        "«አለ» የሚለው ቃል ከቅጥያ ጋር ሲጣመር ማን እንዳለው ያሳያል፦ አለኝ (እኔ)፣ አለህ (ለወንድ)፣ አለሽ (ለሴት)፣ አለው (እሱ)፣ አላት (እሷ)፣ አለን (እኛ)፣ አላቸው (እነሱ)። ነገሮቹ ብዙ ሲሆኑ «አሉ…» እንላለን፦ አሉኝ።",
+      tip: "የሌለንን ነገር ለመናገር «የለኝም» እንላለን፦ ወንድም የለኝም።",
       examples: [
         {
           am: "ወንድም አለኝ።",
@@ -155,8 +155,8 @@ export const FAMILY: SentenceLessonEntry = {
       titleAm: "ባለቤት + ግስ",
       formula: "ባለቤት + ግስ",
       explanation:
-        "A verb tells what someone does, and it comes LAST. For 'he / it' the verb starts with ይ- and ends with -ል; for 'she' it starts with ት- and ends with -ች.",
-      tip: "ይተኛል = sleeps · ይስቃል = laughs · ያለቅሳል = cries · ትጫወታለች = plays (she).",
+        "ግስ አንድ ሰው ምን እንደሚያደርግ ይነግረናል፤ በዐረፍተ ነገሩ መጨረሻ ላይ ይመጣል። ለ«እሱ» ግሱ በ«ይ» ይጀምርና በ«ል» ይጨርሳል፤ ለ«እሷ» ደግሞ በ«ት» ይጀምርና በ«ች» ይጨርሳል።",
+      tip: "ምሳሌ ግሶች፦ ይተኛል ፣ ይስቃል ፣ ያለቅሳል ፣ ትጫወታለች።",
       examples: [
         {
           am: "ወንድሜ ይተኛል።",
@@ -190,8 +190,8 @@ export const FAMILY: SentenceLessonEntry = {
       titleAm: "ባለቤት + ተሳቢ + ግስ",
       formula: "ባለቤት + ተሳቢ(ን) + ግስ",
       explanation:
-        "When the object is a specific, known person or thing — like 'my brother' — we add the ending -ን to it. Compare: ውሃ እጠጣለሁ (I drink water — any water, no ending) but ወንድሜን እወዳለሁ (I love my brother — a particular person, so -ን).",
-      tip: "Rule of thumb: names, 'my …', 'the …' → add -ን. Plain 'a …' or 'some …' → no ending.",
+        "ተሳቢው የታወቀ ሰው ወይም ነገር ሲሆን — ለምሳሌ «ወንድሜ» — የ«ን» ቅጥያ እንጨምርበታለን። ንጽጽሩን እዩ፦ «ውሃ እጠጣለሁ» (ማንኛውም ውሃ፣ ቅጥያ የለውም) እና «ወንድሜን እወዳለሁ» (የተወሰነ ሰው ስለሆነ «ን» አለው)።",
+      tip: "መመሪያው፦ ስም፣ «የእኔ…» ወይም የታወቀ ነገር ከሆነ «ን» ይጨመርበታል፤ ያልታወቀ ተራ ነገር ከሆነ ቅጥያ አያስፈልግም።",
       examples: [
         {
           am: "ወንድሜን እወዳለሁ።",
@@ -229,7 +229,7 @@ export const FAMILY: SentenceLessonEntry = {
       title: "Asking questions",
       titleAm: "ጥያቄ",
       explanation:
-        "ማን means 'who', ስንት means 'how many', and ምን means 'what'. To ask someone's name, say ስምህ ማን ይባላል? ('what is your name called?') — to a girl, ስምሽ ማን ይባላል?",
+        "«ማን» ስለ ሰው ለመጠየቅ፣ «ስንት» ስለ ብዛት ለመጠየቅ፣ «ምን» ደግሞ ስለ ነገር ለመጠየቅ ይጠቅማል። ስም ለመጠየቅ «ስምህ ማን ይባላል?» እንላለን፤ ለሴት ደግሞ «ስምሽ ማን ይባላል?» ይሆናል።",
       examples: [
         {
           am: "ይህ ማን ነው?",
@@ -247,8 +247,8 @@ export const FAMILY: SentenceLessonEntry = {
       title: "Respect: speaking about elders",
       titleAm: "አክብሮት",
       explanation:
-        "In Amharic we show respect to parents, grandparents and teachers by using the PLURAL form of the verb for one person: አባቴ ናቸው instead of አባቴ ነው. For 'he / she' we say እሳቸው. Using respectful forms is an important part of speaking politely.",
-      tip: "Respectful forms: ናቸው (is) · ሄዱ (went) · ይነግሩኛል (they tell me).",
+        "በአማርኛ ወላጆችን፣ አያቶችንና አስተማሪዎችን ለማክበር ለአንድ ሰው እንኳ የብዙ ቁጥር ግስ እንጠቀማለን፦ «አባቴ ነው» ሳይሆን «አባቴ ናቸው» እንላለን። «እሱ» ወይም «እሷ» ለማለትም «እሳቸው» እንላለን። አክብሮት ያለው አነጋገር የጨዋ ንግግር አካል ነው።",
+      tip: "የአክብሮት ቅርጾች፦ ናቸው (ከ«ነው» ይልቅ) · ሄዱ (ከ«ሄደ» ይልቅ) · ይነግሩኛል (ከ«ይነግረኛል» ይልቅ)።",
       examples: [
         {
           am: "አባቴ አስተማሪ ናቸው።",
@@ -280,7 +280,7 @@ export const FAMILY: SentenceLessonEntry = {
       title: "Saying 'not'",
       titleAm: "አሉታዊ አረፍተ ነገር",
       explanation:
-        "'Am not' is አይደለሁም, 'is not' is አይደለም (አይደለችም for a girl), and 'are not' is አይደሉም. A verb is made negative with አይ- … -ም (he/it) or አል- … -ም (I): ያለቅሳል → አያለቅስም. To say someone is NOT HERE we use የለም / የለችም.",
+        "«አይደለሁም» (እኔ)፣ «አይደለም» (ለሴት «አይደለችም»)፣ «አይደሉም» (ለብዙ) ለመካድ ያገለግላሉ። ግስ ደግሞ በ«አይ… ም» (ለእሱ) ወይም በ«አል… ም» (ለእኔ) ይካዳል፦ ያለቅሳል → አያለቅስም። አንድ ሰው እዚህ እንደሌለ ለመናገር «የለም» / «የለችም» እንላለን።",
       examples: [
         {
           am: "እኔ ተማሪ አይደለሁም።",
@@ -307,7 +307,7 @@ export const FAMILY: SentenceLessonEntry = {
       title: "Joining ideas",
       titleAm: "ማያያዣ ቃላት",
       explanation:
-        "Use እና ('and') and ግን ('but') to join ideas. The ending -ና joins two nouns: እናቴና አባቴ (my mother and my father). When two or more people do something, the verb ends in -ሉ: ይጫወታሉ (they play).",
+        "ሐሳቦችን በ«እና» እና በ«ግን» እናገናኛለን። «ና» ቅጥያ ሁለት ስሞችን ያገናኛል፦ እናቴና አባቴ። ሁለት ወይም ከዚያ በላይ ሰዎች አንድ ነገር ሲያደርጉ ግሱ በ«ሉ» ይጨርሳል፦ ይጫወታሉ።",
       examples: [
         {
           am: "እናቴና አባቴ ቤት ናቸው።",
@@ -333,7 +333,7 @@ export const FAMILY: SentenceLessonEntry = {
       title: "Put it together: my family",
       titleAm: "አንቀጽ እንጻፍ",
       explanation:
-        "Here is a short paragraph (አንቀጽ) introducing a family. It uses everything from this lesson: introducing yourself, counting people, 'my …' endings and a closing sentence with the object ending -ን. Try writing your own!",
+        "ይህ ቤተሰብን የሚያስተዋውቅ አጭር አንቀጽ ነው። በዚህ ትምህርት የተማርናቸውን ሁሉ ይጠቀማል፦ ራስን ማስተዋወቅ፣ ሰዎችን መቁጠር፣ «የእኔ…» ቅጥያዎች፣ እና በ«ን» የሚጨርስ ተሳቢ ያለው የመዝጊያ ዐረፍተ ነገር። የራሳችሁን ጻፉ!",
       examples: [
         { am: "ስሜ ሳራ ነው።", en: "(1) My name is Sara." },
         { am: "ቤተሰቤ አራት ሰዎች ናቸው።", en: "(2) My family is four people." },

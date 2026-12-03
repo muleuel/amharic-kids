@@ -10,8 +10,8 @@ export const COLORS: SentenceLessonEntry = {
       title: "Meet the color words",
       titleAm: "የቀለም ስሞች",
       explanation:
-        "Color words are describing words (ቅጽል) — they tell us what something looks like. In this lesson we will use them to build phrases, sentences, questions and a paragraph.",
-      tip: "ብርቱካናማ (the color orange) is named after the fruit ብርቱካን (orange) — that's why they sound alike!",
+        "የቀለም ቃላት ቅጽሎች ናቸው፤ አንድ ነገር ምን እንደሚመስል ይነግሩናል። በዚህ ትምህርት ሐረጎችን፣ ዐረፍተ ነገሮችን፣ ጥያቄዎችንና አንድ አንቀጽ ለመሥራት እንጠቀምባቸዋለን።",
+      tip: "ብርቱካናማ የሚለው የቀለም ስም ከብርቱካን ፍሬ የተወሰደ ነው — ለዚህ ነው ድምፃቸው ተመሳሳይ የሆነው!",
       examples: [
         { am: "ቀይ", en: "red 🔴" },
         { am: "ሰማያዊ", en: "blue 🔵" },
@@ -28,7 +28,7 @@ export const COLORS: SentenceLessonEntry = {
       titleAm: "ቀለም + ስም",
       formula: "ቀለም + ስም",
       explanation:
-        "Just like in English, the color comes BEFORE the noun. Two words together make a phrase.",
+        "ቀለም ከስሙ በፊት ይመጣል። ሁለት ቃላት አብረው ሲመጡ ሐረግ ይሆናሉ።",
       examples: [
         {
           am: "ቀይ ፖም",
@@ -67,7 +67,7 @@ export const COLORS: SentenceLessonEntry = {
       titleAm: "ይህ … ነው",
       formula: "ይህ + ስም + ቀለም + ነው",
       explanation:
-        "Now we turn the phrase into a sentence: name the thing, say its color, and finish with ነው ('is'). For a female we finish with ናት.",
+        "አሁን ሐረጉን ወደ ዐረፍተ ነገር እንቀይረዋለን፦ ነገሩን እንጠራለን፣ ቀለሙን እንናገራለን፣ በ«ነው» እንጨርሳለን። ለሴት ደግሞ በ«ናት» እንጨርሳለን።",
       examples: [
         {
           am: "ይህ ፖም ቀይ ነው።",
@@ -100,7 +100,7 @@ export const COLORS: SentenceLessonEntry = {
       title: "One or many? ነው, ናት, ናቸው",
       titleAm: "ነው ፣ ናት ፣ ናቸው",
       explanation:
-        "The little word at the end must match the thing we talk about: ነው for one masculine thing, ናት for one female, and ናቸው for many. Add -ኡ / -ው to say 'the', and -ዎች / -ኦች for many.",
+        "በመጨረሻ ላይ የምናስቀምጠው ትንሽ ቃል ከምናወራው ነገር ጋር መስማማት አለበት፦ ለአንድ ወንድ ነገር «ነው»፣ ለአንዲት ሴት «ናት»፣ ለብዙ ነገሮች ደግሞ «ናቸው»። «ኡ» ወይም «ው» ቅጥያ የታወቀን ነገር ያሳያል፤ «ዎች» ወይም «ኦች» ደግሞ ብዙ ቁጥርን።",
       examples: [
         {
           am: "ፖሙ ቀይ ነው።",
@@ -129,7 +129,7 @@ export const COLORS: SentenceLessonEntry = {
       titleAm: "የ … ቀለም",
       formula: "የ + ስም + ቀለም + ቀለም + ነው",
       explanation:
-        "The little word የ means 'of'. It attaches to the front of a noun: የሰማይ ቀለም = 'the color of the sky'. This is how we talk about what color something usually is.",
+        "«የ» የሚለው ቅድመ ቅጥያ ባለቤትነትን ወይም ግንኙነትን ያሳያል፤ ከስሙ ፊት ይጣበቃል፦ የሰማይ ቀለም ማለት የሰማይ የሆነ ቀለም ማለት ነው። አንድ ነገር በተለምዶ ምን ዓይነት ቀለም እንዳለው የምንናገረው በዚህ መንገድ ነው።",
       examples: [
         {
           am: "የሰማይ ቀለም ሰማያዊ ነው።",
@@ -177,7 +177,7 @@ export const COLORS: SentenceLessonEntry = {
       title: "Asking about color",
       titleAm: "ጥያቄ",
       explanation:
-        "Use ምንድን ነው ('what is it') or ምን ቀለም ('what color') to ask. A yes/no question keeps the same words as a statement — your voice goes up and we write ?. Answer አዎ (yes) or አይደለም (no, it isn't).",
+        "ለመጠየቅ «ምንድን ነው» ወይም «ምን ቀለም» እንላለን። «አዎ» ወይም «አይደለም» ለሚያስመልሱ ጥያቄዎች ቃላቱ እንደ ዐረፍተ ነገር ናቸው፤ ድምፃችንን ከፍ እናደርጋለን፤ «?» እንጽፋለን። መልሱ «አዎ» (እውነት ነው) ወይም «አይደለም» ይሆናል።",
       examples: [
         {
           am: "የፖም ቀለም ምንድን ነው?",
@@ -201,7 +201,7 @@ export const COLORS: SentenceLessonEntry = {
       title: "Two or three colors",
       titleAm: "ማያያዣ ቃላት",
       explanation:
-        "Join colors with እና ('and') or a comma ፣. Use ግን ('but') to contrast two ideas, and ምክንያቱም ('because') to give a reason after a semicolon ፤.",
+        "ቀለሞችን በ«እና» ወይም በነጠላ ሰረዝ «፣» እናገናኛለን። «ግን» ሁለት ሐሳቦችን ለማነጻጸር፣ «ምክንያቱም» ደግሞ ምክንያት ለመስጠት ያገለግላሉ፤ ምክንያቱን ከድርብ ሰረዝ «፤» በኋላ እናስቀምጠዋለን።",
       examples: [
         {
           am: "የኢትዮጵያ ባንዲራ አረንጓዴ፣ ቢጫ እና ቀይ ነው።",
@@ -241,7 +241,7 @@ export const COLORS: SentenceLessonEntry = {
       titleAm: "እወዳለሁ",
       formula: "ቀለም + እወዳለሁ",
       explanation:
-        "To say 'I like', use the verb እወዳለሁ (and አልወድም for 'I do not like'). To ask a boy 'Which color do you like?', say የትኛውን ቀለም ትወዳለህ? — the ending -ን marks the thing being liked.",
+        "«እወዳለሁ» መውደድን ያሳያል፤ አለመውደድን ደግሞ «አልወድም» እንላለን። ወንድ ልጅን «የትኛውን ቀለም ትወዳለህ?» ብለን እንጠይቃለን፤ «ን» ቅጥያው የሚወደውን ነገር ያመለክታል።",
       examples: [
         {
           am: "ቀይ ቀለም እወዳለሁ።",
@@ -265,7 +265,7 @@ export const COLORS: SentenceLessonEntry = {
       titleAm: "ባለቤት + ተሳቢ + ግስ",
       formula: "ባለቤት + ቀለም + ስም + ግስ",
       explanation:
-        "Now use a color phrase as the object of a sentence. The order is still subject → object → verb, and the whole color phrase (color + noun) stays together before the verb.",
+        "አሁን የቀለም ሐረጉን እንደ ተሳቢ እንጠቀማለን። ቅደም ተከተሉ አሁንም ባለቤት፣ ተሳቢ፣ ግስ ነው፤ የቀለሙ ሐረግ (ቀለም + ስም) ከግሱ በፊት በአንድ ላይ ይቆያል።",
       examples: [
         {
           am: "እናቴ ነጭ ልብስ ትለብሳለች።",
@@ -309,7 +309,7 @@ export const COLORS: SentenceLessonEntry = {
       title: "Saying 'not'",
       titleAm: "አሉታዊ አረፍተ ነገር",
       explanation:
-        "Put አይደለም ('is not') at the end instead of ነው. For a female it is አይደለችም and for many it is አይደሉም. A common pattern: say what it is NOT, then what it IS.",
+        "ከ«ነው» ይልቅ በመጨረሻ ላይ «አይደለም» እናስቀምጣለን። ለሴት «አይደለችም»፣ ለብዙ «አይደሉም» ይሆናል። ብዙ ጊዜ መጀመሪያ ምን እንዳልሆነ፣ ቀጥሎ ምን እንደሆነ እንናገራለን።",
       examples: [
         {
           am: "ሣሩ ቀይ አይደለም።",
@@ -336,8 +336,8 @@ export const COLORS: SentenceLessonEntry = {
       title: "Put it together: a paragraph",
       titleAm: "አንቀጽ እንጻፍ",
       explanation:
-        "Read these two short paragraphs about colors. Each sentence adds one new fact. Then try writing your own about your favorite color!",
-      tip: "Notice how the first sentence of a paragraph introduces the topic, and the next ones give details.",
+        "ስለ ቀለም የተጻፉትን እነዚህን ሁለት አጫጭር አንቀጾች አንብቡ። እያንዳንዱ ዐረፍተ ነገር አንድ አዲስ መረጃ ይጨምራል። ከዚያ ስለምትወዱት ቀለም የራሳችሁን አንቀጽ ጻፉ!",
+      tip: "የአንቀጽ የመጀመሪያው ዐረፍተ ነገር ርዕሱን ያስተዋውቃል፤ ቀጣዮቹ ደግሞ ዝርዝር ይሰጣሉ።",
       examples: [
         { am: "ይህ የኢትዮጵያ ባንዲራ ነው።", en: "(1) This is the Ethiopian flag." },
         { am: "ባንዲራው አረንጓዴ፣ ቢጫ እና ቀይ ቀለሞች አሉት።", en: "(2) The flag has green, yellow and red colors." },

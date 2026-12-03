@@ -10,8 +10,8 @@ export const ANIMALS: SentenceLessonEntry = {
       title: "What is a sentence?",
       titleAm: "ዐረፍተ ነገር ምንድን ነው?",
       explanation:
-        "A word names one thing. A phrase is two or more words that belong together but do not give a complete idea yet. A sentence gives a complete idea and ends with the Amharic full stop ።. In this lesson we climb a ladder — word, phrase, sentence — using animals.",
-      tip: "Amharic puts the verb, or the little word ነው ('is'), at the END of the sentence. Watch for it in every example!",
+        "ቃል አንድን ነገር ይጠራል። ሐረግ አብረው የሚሄዱ ሁለት ወይም ከዚያ በላይ ቃላት ናቸው፤ ሆኖም ሙሉ ሐሳብ ገና አይሰጥም። ዐረፍተ ነገር ደግሞ ሙሉ ሐሳብ ይሰጣል፤ በአማርኛ ሙሉ ነጥብ «።» ይጠናቀቃል። በዚህ ትምህርት እንስሳትን በመጠቀም እንደ መሰላል ደረጃ በደረጃ እንወጣለን — ቃል፣ ሐረግ፣ ዐረፍተ ነገር።",
+      tip: "አማርኛ ግሡን፣ ወይም «ነው» የሚለውን ትንሽ ቃል፣ በዐረፍተ ነገሩ መጨረሻ ላይ ያስቀምጣል። በእያንዳንዱ ምሳሌ ውስጥ እንመልከተው!",
       examples: [
         { am: "ውሻ", en: "A word: dog", parts: [noun("ውሻ", "dog")] },
         {
@@ -30,7 +30,7 @@ export const ANIMALS: SentenceLessonEntry = {
       title: "Meet the animal words",
       titleAm: "የእንስሳት ስሞች",
       explanation:
-        "Words that name animals, people, places and things are called nouns (ስም). Tap 🔊 to hear each word, then say it out loud.",
+        "እንስሳትን፣ ሰዎችን፣ ቦታዎችንና ነገሮችን የሚጠሩ ቃላት ስም ይባላሉ። እያንዳንዱን ቃል ለመስማት 🔊 ን ንኩ፤ ከዚያም ጮክ ብላችሁ ደግሙት።",
       examples: [
         { am: "ውሻ", en: "dog 🐶" },
         { am: "ድመት", en: "cat 🐱" },
@@ -47,8 +47,8 @@ export const ANIMALS: SentenceLessonEntry = {
       titleAm: "ቅጽል",
       formula: "ቅጽል + ስም",
       explanation:
-        "A describing word (ቅጽል) tells us more about a noun. Put it BEFORE the noun to make a phrase. Four useful ones: ትልቅ (big), ትንሽ (small), ጠንካራ (strong), ፈጣን (fast).",
-      tip: "A phrase is not a full sentence yet — it has no ending word such as ነው.",
+        "ቅጽል ስለ አንድ ስም ተጨማሪ ነገር ይነግረናል። ሐረግ ለመሥራት ቅጽሉን ከስሙ በፊት አስቀምጡ። ለምሳሌ፦ ትልቅ፣ ትንሽ፣ ጠንካራ፣ ፈጣን።",
+      tip: "ሐረግ ገና ሙሉ ዐረፍተ ነገር አይደለም፤ እንደ «ነው» ያለ የሚያጠናቅቅ ቃል የለውም።",
       examples: [
         {
           am: "ትልቅ ዝሆን",
@@ -77,8 +77,8 @@ export const ANIMALS: SentenceLessonEntry = {
       titleAm: "ይህ … ነው",
       formula: "ይህ + ስም + ነው",
       explanation:
-        "ይህ means 'this' and ነው means 'is'. Notice that ነው sits at the end. For a female animal we say ይህች … ናት instead.",
-      tip: "Amharic has no separate word for 'a' or 'an': ይህ ውሻ ነው means 'This is a dog.'",
+        "«ይህ» አጠገባችን ያለን ነገር ለማሳየት የሚጠቅም ቃል ነው፤ «ነው» ደግሞ መሆንን ያሳያል። «ነው» በዐረፍተ ነገሩ መጨረሻ ላይ እንደሚቀመጥ ልብ በሉ። ለሴት እንስሳ ግን «ይህች … ናት» እንላለን።",
+      tip: "«ይህ ውሻ ነው» ለማለት «አንድ» የሚለውን ቃል መጨመር አያስፈልግም።",
       examples: [
         {
           am: "ይህ ውሻ ነው።",
@@ -107,8 +107,8 @@ export const ANIMALS: SentenceLessonEntry = {
       titleAm: "ብዙ ቁጥር",
       formula: "እነዚህ + ብዙ ስም + ናቸው",
       explanation:
-        "To talk about many animals, add -ዎች or -ኦች to the noun (ውሻ → ውሾች). Then 'this' becomes እነዚህ ('these') and ነው becomes ናቸው.",
-      tip: "Describing words can change for 'many' too: ትልቅ → ትላልቅ (big), ትንሽ → ትናንሽ (small).",
+        "ስለ ብዙ እንስሳት ለመናገር በስሙ መጨረሻ ላይ «ዎች» ወይም «ኦች» እንጨምራለን (ውሻ → ውሾች)። ከዚያ «ይህ» ወደ «እነዚህ»፣ «ነው» ደግሞ ወደ «ናቸው» ይቀየራል።",
+      tip: "ቅጽሎችም ለብዙ ቁጥር ይቀየራሉ፦ ትልቅ → ትላልቅ፣ ትንሽ → ትናንሽ።",
       examples: [
         { am: "ውሾች", en: "dogs (ውሻ → ውሾች)" },
         { am: "ድመቶች", en: "cats (ድመት → ድመቶች)" },
@@ -134,8 +134,8 @@ export const ANIMALS: SentenceLessonEntry = {
       title: "Saying 'the'",
       titleAm: "ቅጥያዎች",
       explanation:
-        "Amharic has no separate word for 'the'. We add a small ending to the noun instead: -ው for a masculine word, -ዋ or -ቷ for a feminine one. If the noun ends in a consonant, the ending becomes the vowel -ኡ ('u').",
-      tip: "Learn the forms by sound — tap 🔊 on each one and repeat it.",
+        "የታወቀን እንስሳ ለመጥራት በስሙ መጨረሻ ላይ ትንሽ ቅጥያ እንጨምራለን፦ ለወንድ «ው»፣ ለሴት «ዋ» ወይም «ቷ»። ስሙ በተነባቢ ፊደል ከጨረሰ ቅጥያው «ኡ» ይሆናል (ዝሆን → ዝሆኑ)።",
+      tip: "ቅጥያዎቹን በድምፃቸው ተማሩ — እያንዳንዱን ለመስማት 🔊 ን ንኩና ደግሙት።",
       examples: [
         { am: "ውሻው", en: "the dog (ውሻ + ው)" },
         { am: "ዝሆኑ", en: "the elephant (ዝሆን + ኡ)" },
@@ -151,8 +151,8 @@ export const ANIMALS: SentenceLessonEntry = {
       titleAm: "ስም + ቅጽል + ነው",
       formula: "ስም + ቅጽል + ነው",
       explanation:
-        "To describe an animal in a full sentence, say the noun first, then the describing word, and close with ነው. For a female animal use ናት; for many animals use ናቸው.",
-      tip: "Compare: ትልቅ ውሻ (a big dog) is only a phrase, but ውሻው ትልቅ ነው (the dog is big) is a sentence.",
+        "አንድን እንስሳ በሙሉ ዐረፍተ ነገር ለመግለጽ መጀመሪያ ስሙን፣ ቀጥሎ ቅጽሉን እንናገራለን፤ በመጨረሻም «ነው» እንላለን። ለሴት እንስሳ «ናት»፣ ለብዙ እንስሳት ደግሞ «ናቸው» እንጠቀማለን።",
+      tip: "ንጽጽሩን እዩ፦ «ትልቅ ውሻ» ሐረግ ብቻ ነው፤ «ውሻው ትልቅ ነው» ግን ዐረፍተ ነገር ነው።",
       examples: [
         {
           am: "ውሻው ትልቅ ነው።",
@@ -186,8 +186,8 @@ export const ANIMALS: SentenceLessonEntry = {
       titleAm: "ባለቤት + ግስ",
       formula: "ባለቤት + ግስ",
       explanation:
-        "A verb (ግስ) tells what someone does. The doer is the subject (ባለቤት). In Amharic the verb comes LAST and changes to match the doer: for 'he / it' it starts with ይ- and ends with -ል; for 'she / it (female)' it starts with ት- and ends with -ች.",
-      tip: "ይሮጣል = runs · ይዋኛል = swims · ይተኛል = sleeps · ይበላል = eats · ይጠጣል = drinks · ይጮኃል = barks.",
+        "ግስ አንድ ሰው ወይም እንስሳ ምን እንደሚያደርግ ይነግረናል። ሥራውን የሚሠራው ባለቤት ይባላል። በአማርኛ ግሱ ሁልጊዜ በመጨረሻ ይመጣል፤ እንደ ባለቤቱም ይለወጣል፦ ለ«እሱ» በ«ይ» ይጀምርና በ«ል» ይጨርሳል፤ ለ«እሷ» ደግሞ በ«ት» ይጀምርና በ«ች» ይጨርሳል።",
+      tip: "ምሳሌ ግሶች፦ ይሮጣል ፣ ይዋኛል ፣ ይተኛል ፣ ይበላል ፣ ይጠጣል ፣ ይጮኃል።",
       examples: [
         {
           am: "ውሻው ይሮጣል።",
@@ -221,8 +221,8 @@ export const ANIMALS: SentenceLessonEntry = {
       titleAm: "ባለቤት + ተሳቢ + ግስ",
       formula: "ባለቤት + ተሳቢ + ግስ",
       explanation:
-        "Add the thing the action is done to — the object (ተሳቢ) — between the subject and the verb. English says 'The dog eats a bone' (subject – verb – object). Amharic says 'The dog a-bone eats' (subject – object – verb).",
-      tip: "Remember the order: WHO → WHAT → DOES. The verb is always last!",
+        "ድርጊቱ የሚደረግበትን ነገር — ተሳቢውን — በባለቤቱና በግሱ መካከል አስቀምጡ። በአማርኛ ቅደም ተከተሉ ባለቤት፣ ተሳቢ፣ ግስ ነው፤ ማለትም «ውሻው አጥንት ይበላል» እንላለን እንጂ «ውሻው ይበላል አጥንት» አንልም።",
+      tip: "ቅደም ተከተሉን አስታውሱ፦ ማን → ምን → ምን ያደርጋል። ግሱ ሁልጊዜ መጨረሻ ላይ ይመጣል!",
       examples: [
         {
           am: "ውሻው አጥንት ይበላል።",
@@ -255,7 +255,7 @@ export const ANIMALS: SentenceLessonEntry = {
       title: "Asking questions",
       titleAm: "ጥያቄ",
       explanation:
-        "ምን means 'what'. To ask about the object, put ምን where the answer would go. To ask what something is, say ምንድን ነው. A yes/no question uses exactly the same words as a statement — your voice goes up and we write ?.",
+        "«ምን» ስለ አንድ ነገር ለመጠየቅ የምንጠቀምበት ቃል ነው። ስለ ተሳቢው ለመጠየቅ መልሱ በሚገባበት ቦታ «ምን»ን እናስቀምጣለን። አንድ ነገር ምን እንደሆነ ለመጠየቅ «ምንድን ነው?» እንላለን። «አዎ» ወይም «አይደለም» የሚል መልስ ለሚፈልጉ ጥያቄዎች ደግሞ ልክ እንደ ዐረፍተ ነገር እንናገራለን፤ ድምፃችንን ከፍ እናደርጋለን፤ መጨረሻ ላይም «?» እንጽፋለን።",
       examples: [
         {
           am: "ይህ ምንድን ነው?",
@@ -279,7 +279,7 @@ export const ANIMALS: SentenceLessonEntry = {
       title: "Saying 'not'",
       titleAm: "አሉታዊ አረፍተ ነገር",
       explanation:
-        "To say 'is not', use አይደለም (አይደለችም for a female, አይደሉም for many). To say an action does NOT happen, wrap the verb: ይሮጣል → አይሮጥም. For a female the pattern is አት- … -ም: ትዋኛለች → አትዋኝም.",
+        "«ነው»ን ለመካድ «አይደለም» እንላለን (ለሴት «አይደለችም»፣ ለብዙዎች «አይደሉም»)። አንድ ድርጊት እንደማይደረግ ለመናገር ደግሞ ግሱን በ«አይ» እንጀምርና በ«ም» እንጨርሰዋለን፦ ይሮጣል → አይሮጥም። ለሴት «አት… ም» ይሆናል፦ ትዋኛለች → አትዋኝም።",
       examples: [
         {
           am: "ይህ ውሻ አይደለም።",
@@ -307,8 +307,8 @@ export const ANIMALS: SentenceLessonEntry = {
       title: "Yesterday",
       titleAm: "ያለፈ ጊዜ",
       explanation:
-        "For things that already happened, the verb changes: ይበላል (eats) → በላ (ate). Add the time word ትናንት (yesterday). For a female subject the verb ends in -ች.",
-      tip: "ዛሬ = today · ትናንት = yesterday.",
+        "ቀደም ብለው ለተከናወኑ ነገሮች ግሱ ይለወጣል፦ ይበላል → በላ። «ትናንት» የሚለውን የጊዜ ቃል እንጨምራለን። ባለቤቱ ሴት ከሆነች ግሱ በ«ች» ይጨርሳል።",
+      tip: "ዛሬ ማለት የአሁኑ ቀን ነው፤ ትናንት ደግሞ ያለፈው ቀን ነው።",
       examples: [
         {
           am: "ውሻው ትናንት አጥንት በላ።",
@@ -346,7 +346,7 @@ export const ANIMALS: SentenceLessonEntry = {
       title: "Joining ideas",
       titleAm: "ማያያዣ ቃላት",
       explanation:
-        "እና means 'and', ግን means 'but', ወይም means 'or'. The ending -ና also glues two nouns together: ውሻውና ድመቷ (the dog and the cat). A comma is ፣ and a semicolon is ፤.",
+        "«እና» ሁለት ነገሮችን ያገናኛል፤ «ግን» ተቃራኒ ሐሳብን ያሳያል፤ «ወይም» ደግሞ ምርጫን ያሳያል። «ና» ቅጥያም ሁለት ስሞችን ያገናኛል፦ ውሻውና ድመቷ። ነጠላ ሰረዝ «፣» ሲሆን ድርብ ሰረዝ ደግሞ «፤» ነው።",
       examples: [
         {
           am: "ዝሆኑ ትልቅ እና ጠንካራ ነው።",
@@ -378,8 +378,8 @@ export const ANIMALS: SentenceLessonEntry = {
       title: "Put it together: a paragraph",
       titleAm: "አንቀጽ እንጻፍ",
       explanation:
-        "A paragraph (አንቀጽ) is a group of sentences about one idea. Read these two paragraphs. Notice how each sentence builds on the one before it — first WHAT it is, then what it is LIKE, then what it DOES.",
-      tip: "When the subject is clear, Amharic often drops it: ሣር ይበላል። means 'It eats grass.'",
+        "አንቀጽ ስለ አንድ ሐሳብ የሚናገሩ ዐረፍተ ነገሮች ስብስብ ነው። እነዚህን ሁለት አንቀጾች አንብቡ። እያንዳንዱ ዐረፍተ ነገር ከቀዳሚው ላይ እንዴት እንደሚጨምር ልብ በሉ — መጀመሪያ ምን እንደሆነ፣ ቀጥሎ ምን እንደሚመስል፣ በመጨረሻም ምን እንደሚያደርግ።",
+      tip: "ባለቤቱ ግልጽ ሲሆን አማርኛ ብዙ ጊዜ ይተወዋል፦ «ሣር ይበላል።» ማለት «እሱ ሣር ይበላል።» ማለት ነው።",
       examples: [
         { am: "ይህ ዝሆን ነው።", en: "(1) This is an elephant." },
         { am: "ዝሆኑ ትልቅ እና ጠንካራ ነው።", en: "(2) The elephant is big and strong." },

@@ -433,8 +433,8 @@ export function SentenceLesson({
             {!wasCorrect && (
               <p className="mt-2 text-sm font-semibold text-foreground/60">
                 {isSentence
-                  ? "Tip: the verb (or ነው) goes at the end of an Amharic sentence."
-                  : "Tip: in a phrase, the describing word comes before the noun."}
+                  ? "ምክር፦ በአማርኛ ዐረፍተ ነገር ግሱ (ወይም «ነው») መጨረሻ ላይ ይመጣል።"
+                  : "ምክር፦ በሐረግ ውስጥ ቅጽሉ ከስሙ በፊት ይመጣል።"}
               </p>
             )}
           </div>

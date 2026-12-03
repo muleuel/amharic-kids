@@ -17,8 +17,8 @@ export const verb = part("verb");
 export const other = part("other");
 
 export const ORDER_INSTRUCTION =
-  "Tap the words in the right order to build the sentence.";
-export const FILL_INSTRUCTION = "Choose the word that completes the sentence.";
+  "ቃላቱን በትክክለኛው ቅደም ተከተል በመንካት ዐረፍተ ነገሩን ገንባ።";
+export const FILL_INSTRUCTION = "ዐረፍተ ነገሩን የሚያሟላውን ቃል ምረጥ።";
 
 export const order = (
   english: string,
