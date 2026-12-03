@@ -34,11 +34,13 @@ model Subject {
 enum LessonKind {
   QUIZ
   DIALOGUE
+  SENTENCE
 }
 
 // A bite-sized lesson inside a subject, played as one game session. QUIZ
 // lessons are driven by `items`; DIALOGUE lessons are driven by
-// `dialogueLines` + `dialogueQuestions` instead.
+// `dialogueLines` + `dialogueQuestions`; SENTENCE lessons are driven by
+// `sentenceSteps` (teaching) + `sentenceExercises` (practice).
 model Lesson {
   id                String             @id @default(cuid())
   subjectId         String
@@ -51,10 +53,52 @@ model Lesson {
   items             Item[]
   dialogueLines     DialogueLine[]
   dialogueQuestions DialogueQuestion[]
+  sentenceSteps     SentenceStep[]
+  sentenceExercises SentenceExercise[]
   progress          Progress[]
 
   @@unique([subjectId, slug])
   @@unique([subjectId, order])
+}
+
+// One teaching card of a SENTENCE lesson: a single grammar idea, a formula,
+// and worked examples. `examples` is a JSON array of
+// { am, en, parts?: [{ am, en, role }] } — see prisma/sentences/types.ts.
+model SentenceStep {
+  id          String  @id @default(cuid())
+  lessonId    String
+  lesson      Lesson  @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+  order       Int
+  title       String
+  titleAm     String
+  explanation String
+  formula     String?
+  tip         String?
+  examples    Json
+}
+
+enum SentenceExerciseKind {
+  ORDER
+  FILL
+}
+
+// One practice question at the end of a SENTENCE lesson.
+// ORDER: build `answer` from shuffled word tiles; `options` holds extra
+//        distractor tiles. FILL: pick the word that completes
+//        `blankSentence`; `answer` is the missing word and `options` are the
+//        choices. `alsoAccept` lists other fully-correct orderings (ORDER).
+model SentenceExercise {
+  id            String               @id @default(cuid())
+  lessonId      String
+  lesson        Lesson               @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+  order         Int
+  kind          SentenceExerciseKind
+  instruction   String
+  english       String
+  answer        String
+  blankSentence String?
+  options       Json
+  alsoAccept    Json
 }
 
 // One line of a scripted conversation between two characters.

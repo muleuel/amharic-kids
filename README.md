@@ -13,10 +13,16 @@ earning stars and badges along the way.
 - **Numbers** — counting 1–10 and tens up to a hundred, in Ge'ez numerals.
 - **Words** — vocabulary across animals, colors, family, food, and body
   parts, with emoji + English hints.
+- **Sentence Building (ዐረፍተ ነገር አመሰራረት)** — one step-by-step lesson for
+  each Words topic (animals, colors, family, food, body). Each lesson climbs
+  from words → phrases → sentences → questions → negatives → past tense →
+  a short paragraph, with color-coded word breakdowns (subject / object /
+  verb / describing word), then ends with an exercise: tap word tiles into
+  the right order, or pick the word that completes the sentence.
 - **Conversations** — scripted dialogues (Family, Education, Time &
-  Calendar, Greetings) between two recurring characters, read line by
-  line, followed by comprehension questions — a step up for kids ready
-  for full sentences.
+  Calendar, Greetings, Baptism, New Year, Calendar & Seasons, Meskel)
+  between two recurring characters, read line by line, followed by
+  comprehension questions — a step up for kids ready for full sentences.
 - **Pronunciation** — tap-to-hear audio via the browser's built-in
   Web Speech API (needs an Amharic voice installed on the device).
 - **Abugida Chant** — the traditional 33-row diagonal recitation of the
@@ -70,6 +76,10 @@ Open [http://localhost:3000](http://localhost:3000).
   `dictionary-data.json`
 - `src/lib/quiz.ts` — builds multiple-choice questions per subject type
 - `src/components/QuizGame.tsx` — the shared multiple-choice quiz UI
+- `prisma/sentences/` — the Sentence Building lessons (`types.ts` describes
+  the content model; one file per Words topic)
+- `src/components/SentenceLesson.tsx` — teaching cards + tile/fill-in exercise
+- `src/lib/sentence.ts` — splits sentences into word tiles and checks answers
 - `src/components/DialogueGame.tsx` — chat-style dialogue reader +
   comprehension quiz
 - `src/components/SpeakButton.tsx` — Web Speech API pronunciation button

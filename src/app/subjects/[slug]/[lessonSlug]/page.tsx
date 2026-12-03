@@ -2,8 +2,11 @@ import { notFound, redirect } from "next/navigation";
 import { prisma } from "@/lib/prisma";
 import { getActiveKid } from "@/lib/kid-session";
 import { buildQuestions, shuffle } from "@/lib/quiz";
+import { buildTiles } from "@/lib/sentence";
 import { QuizGame } from "@/components/QuizGame";
 import { DialogueGame } from "@/components/DialogueGame";
+import { SentenceLesson } from "@/components/SentenceLesson";
+import type { SentenceExample } from "../../../../../prisma/sentences/types";
 
 export default async function LessonPage(
   props: PageProps<"/subjects/[slug]/[lessonSlug]">,
@@ -21,6 +24,8 @@ export default async function LessonPage(
       items: { orderBy: { order: "asc" } },
       dialogueLines: { orderBy: { order: "asc" } },
       dialogueQuestions: { orderBy: { order: "asc" } },
+      sentenceSteps: { orderBy: { order: "asc" } },
+      sentenceExercises: { orderBy: { order: "asc" } },
     },
   });
   if (!lesson) notFound();
@@ -50,6 +55,43 @@ export default async function LessonPage(
         nextLessonHref={nextLessonHref}
         lines={lesson.dialogueLines}
         questions={questions}
+      />
+    );
+  }
+
+  if (lesson.kind === "SENTENCE") {
+    const steps = lesson.sentenceSteps.map((s) => ({
+      id: s.id,
+      title: s.title,
+      titleAm: s.titleAm,
+      explanation: s.explanation,
+      formula: s.formula,
+      tip: s.tip,
+      examples: s.examples as unknown as SentenceExample[],
+    }));
+
+    const exercises = lesson.sentenceExercises.map((e) => {
+      const options = e.options as string[];
+      return {
+        id: e.id,
+        kind: e.kind,
+        instruction: e.instruction,
+        english: e.english,
+        answer: e.answer,
+        blankSentence: e.blankSentence,
+        tiles: e.kind === "ORDER" ? buildTiles(e.answer, options) : [],
+        options: e.kind === "FILL" ? shuffle(options) : [],
+        alsoAccept: e.alsoAccept as string[],
+      };
+    });
+
+    return (
+      <SentenceLesson
+        lessonId={lesson.id}
+        backHref={backHref}
+        nextLessonHref={nextLessonHref}
+        steps={steps}
+        exercises={exercises}
       />
     );
   }

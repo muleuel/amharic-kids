@@ -9,6 +9,7 @@ import {
   fidelLatin,
 } from "./content";
 import dictionaryData from "./dictionary-data.json";
+import { SENTENCE_LESSONS } from "./sentences";
 
 const adapter = new PrismaBetterSqlite3({
   url: process.env.DATABASE_URL ?? "file:./dev.db",
@@ -61,6 +62,17 @@ async function main() {
     },
   });
 
+  const sentences = await prisma.subject.create({
+    data: {
+      slug: "sentences",
+      name: "Sentence Building",
+      nameAm: "ዐረፍተ ነገር አመሰራረት",
+      icon: "🧩",
+      color: "pink",
+      order: 4,
+    },
+  });
+
   const dialogues = await prisma.subject.create({
     data: {
       slug: "dialogues",
@@ -68,7 +80,7 @@ async function main() {
       nameAm: "ንግግሮች",
       icon: "💬",
       color: "teal",
-      order: 4,
+      order: 5,
     },
   });
 
@@ -154,6 +166,45 @@ async function main() {
     });
   }
 
+  // --- Sentence Building: one lesson per Words topic (steps, then exercise) ---
+  for (const [i, sentence] of SENTENCE_LESSONS.entries()) {
+    const lesson = await prisma.lesson.create({
+      data: {
+        subjectId: sentences.id,
+        slug: sentence.slug,
+        title: sentence.title,
+        titleAm: sentence.titleAm,
+        order: i + 1,
+        kind: "SENTENCE",
+      },
+    });
+    await prisma.sentenceStep.createMany({
+      data: sentence.steps.map((step, j) => ({
+        lessonId: lesson.id,
+        order: j + 1,
+        title: step.title,
+        titleAm: step.titleAm,
+        explanation: step.explanation,
+        formula: step.formula ?? null,
+        tip: step.tip ?? null,
+        examples: step.examples,
+      })),
+    });
+    await prisma.sentenceExercise.createMany({
+      data: sentence.exercises.map((ex, j) => ({
+        lessonId: lesson.id,
+        order: j + 1,
+        kind: ex.kind,
+        instruction: ex.instruction,
+        english: ex.english,
+        answer: ex.answer,
+        blankSentence: ex.kind === "FILL" ? ex.blankSentence : null,
+        options: ex.kind === "FILL" ? ex.options : (ex.extraTiles ?? []),
+        alsoAccept: ex.kind === "ORDER" ? (ex.alsoAccept ?? []) : [],
+      })),
+    });
+  }
+
   // --- Conversations: scripted dialogues with comprehension questions ---
   for (const [i, dialogue] of DIALOGUE_LESSONS.entries()) {
     const lesson = await prisma.lesson.create({
@@ -234,6 +285,13 @@ async function main() {
         description: "Complete every Words lesson.",
       },
       {
+        slug: "sentence-builder",
+        name: "Sentence Builder",
+        nameAm: "ዐረፍተ ነገር ገንቢ",
+        icon: "🧩",
+        description: "Complete every Sentence Building lesson.",
+      },
+      {
         slug: "conversation-champ",
         name: "Conversation Champ",
         nameAm: "የንግግር ባለሙያ",
@@ -261,8 +319,10 @@ async function main() {
   const itemCount = await prisma.item.count();
   const dialogueLineCount = await prisma.dialogueLine.count();
   const dictionaryCount = await prisma.dictionaryWord.count();
+  const stepCount = await prisma.sentenceStep.count();
+  const exerciseCount = await prisma.sentenceExercise.count();
   console.log(
-    `Seeded ${lessonCount} lessons, ${itemCount} items, ${dialogueLineCount} dialogue lines, and ${dictionaryCount} dictionary words.`,
+    `Seeded ${lessonCount} lessons, ${itemCount} items, ${dialogueLineCount} dialogue lines, ${stepCount} sentence steps, ${exerciseCount} sentence exercises, and ${dictionaryCount} dictionary words.`,
   );
 }
 

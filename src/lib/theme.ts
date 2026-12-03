@@ -1,4 +1,9 @@
-export type SubjectSlug = "fidel" | "numbers" | "words" | "dialogues";
+export type SubjectSlug =
+  | "fidel"
+  | "numbers"
+  | "words"
+  | "sentences"
+  | "dialogues";
 
 export const SUBJECT_THEME: Record<
   SubjectSlug,
@@ -24,6 +29,13 @@ export const SUBJECT_THEME: Record<
     border: "border-orange-dark",
     text: "text-orange-dark",
     ring: "ring-orange",
+  },
+  sentences: {
+    bg: "bg-pink",
+    bgSoft: "bg-pink/15",
+    border: "border-pink-dark",
+    text: "text-pink-dark",
+    ring: "ring-pink",
   },
   dialogues: {
     bg: "bg-teal",
