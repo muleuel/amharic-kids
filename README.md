@@ -8,8 +8,12 @@ earning stars and badges along the way.
 ## Features
 
 - **No-login kid profiles** — pick an avatar and a name, no passwords.
-- **Fidel (alphabet)** — 32 lessons covering the full 7-order Amharic
-  syllabary (224 characters), one family per lesson.
+- **Fidel (alphabet)** — 33 family lessons covering the full 7-order Amharic
+  syllabary (231 characters). Each lesson first walks through the family
+  (e.g. ሀ ሁ ሂ ሃ ሄ ህ ሆ) one letter at a time — sound, order name (ግዕዝ, ካዕብ…),
+  shape hint and example words — then ends with 11 puzzles: sound match,
+  missing letter, spot-it grid, odd one out, memory match, order-the-row and
+  more. A final **Fidel Challenge** mixes random families for review.
 - **Numbers** — counting 1–10 and tens up to a hundred, in Ge'ez numerals.
 - **Words** — vocabulary across animals, colors, family, food, and body
   parts, with emoji + English hints.
@@ -78,6 +82,8 @@ Open [http://localhost:3000](http://localhost:3000).
 - `src/components/QuizGame.tsx` — the shared multiple-choice quiz UI
 - `prisma/sentences/` — the Sentence Building lessons (`types.ts` describes
   the content model; one file per Words topic)
+- `src/components/FidelLesson.tsx` / `FidelPuzzles.tsx` — letter-by-letter
+  teaching flow and the puzzle games; `src/lib/fidel-puzzles.ts` builds them
 - `src/components/SentenceLesson.tsx` — teaching cards + tile/fill-in exercise
 - `src/lib/sentence.ts` — splits sentences into word tiles and checks answers
 - `src/components/DialogueGame.tsx` — chat-style dialogue reader +

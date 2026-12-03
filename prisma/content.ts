@@ -162,8 +162,8 @@ export function buildAbugidaChant(): AbugidaCell[][] {
   return rows;
 }
 
-const ORDER_VOWELS = ["a", "u", "i", "aa", "e", "", "o"];
-const GLOTTAL_VOWELS = ["a", "u", "i", "aa", "e", "i", "o"];
+const ORDER_VOWELS = ["a", "u", "i", "aa", "e", "ə", "o"];
+const GLOTTAL_VOWELS = ["a", "u", "i", "aa", "e", "ə", "o"];
 
 export function fidelLatin(family: FidelFamily, orderIndex: number): string {
   if (family.vowelsOnly) return GLOTTAL_VOWELS[orderIndex];

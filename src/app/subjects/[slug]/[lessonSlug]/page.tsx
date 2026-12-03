@@ -6,6 +6,13 @@ import { buildTiles } from "@/lib/sentence";
 import { QuizGame } from "@/components/QuizGame";
 import { DialogueGame } from "@/components/DialogueGame";
 import { SentenceLesson } from "@/components/SentenceLesson";
+import { FidelLesson } from "@/components/FidelLesson";
+import {
+  buildFamilyPuzzles,
+  buildLetterCards,
+  buildReviewPuzzles,
+  findFamily,
+} from "@/lib/fidel-puzzles";
 import type { SentenceExample } from "../../../../../prisma/sentences/types";
 
 export default async function LessonPage(
@@ -94,6 +101,25 @@ export default async function LessonPage(
         exercises={exercises}
       />
     );
+  }
+
+  if (subject.slug === "fidel") {
+    const isReview = lesson.slug === "review";
+    const family = findFamily(lesson.items[0]?.family);
+    if (isReview || family) {
+      return (
+        <FidelLesson
+          lessonId={lesson.id}
+          backHref={backHref}
+          nextLessonHref={nextLessonHref}
+          title={lesson.title}
+          letters={family && !isReview ? buildLetterCards(family) : []}
+          puzzles={
+            family && !isReview ? buildFamilyPuzzles(family) : buildReviewPuzzles()
+          }
+        />
+      );
+    }
   }
 
   const questions = buildQuestions(subject.slug, lesson.slug, lesson.items);

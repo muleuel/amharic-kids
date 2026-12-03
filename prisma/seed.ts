@@ -106,6 +106,18 @@ async function main() {
     });
   }
 
+  // Mixed review: no items of its own — the page builds fresh puzzles
+  // from random families every time it is opened.
+  await prisma.lesson.create({
+    data: {
+      subjectId: fidel.id,
+      slug: "review",
+      title: "Fidel Challenge",
+      titleAm: "ፈተና",
+      order: FIDEL_FAMILIES.length + 1,
+    },
+  });
+
   // --- Numbers: counting 1-10, then tens up to 100 ---
   const countingLesson = await prisma.lesson.create({
     data: {
