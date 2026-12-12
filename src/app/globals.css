@@ -14,6 +14,7 @@
   --pink: #ff6f9c;
   --pink-dark: #d6336c;
   --green: #3ecf8e;
+  --green-dark: #1fa36b;
   --teal: #2dd4bf;
   --teal-dark: #0f9488;
 }
@@ -32,6 +33,7 @@
   --color-pink: var(--pink);
   --color-pink-dark: var(--pink-dark);
   --color-green: var(--green);
+  --color-green-dark: var(--green-dark);
   --color-teal: var(--teal);
   --color-teal-dark: var(--teal-dark);
   --font-sans: var(--font-baloo);

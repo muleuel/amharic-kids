@@ -3,6 +3,7 @@ export type SubjectSlug =
   | "numbers"
   | "words"
   | "sentences"
+  | "spelling"
   | "dialogues";
 
 export const SUBJECT_THEME: Record<
@@ -36,6 +37,13 @@ export const SUBJECT_THEME: Record<
     border: "border-pink-dark",
     text: "text-pink-dark",
     ring: "ring-pink",
+  },
+  spelling: {
+    bg: "bg-green",
+    bgSoft: "bg-green/15",
+    border: "border-green-dark",
+    text: "text-green-dark",
+    ring: "ring-green",
   },
   dialogues: {
     bg: "bg-teal",

@@ -17,6 +17,10 @@ earning stars and badges along the way.
 - **Numbers** — counting 1–10 and tens up to a hundred, in Ge'ez numerals.
 - **Words** — vocabulary across animals, colors, family, food, and body
   parts, with emoji + English hints.
+- **Spelling (ሆሄያት)** — see a picture, hear the word, then build it from
+  letter tiles (with look-alike decoys), backspace, 3 hints per word and a
+  timer. One lesson per Words topic plus a random Spelling Mix; a word counts
+  as spelled cleanly with no hints and at most one slip.
 - **Sentence Building (ዐረፍተ ነገር አመሰራረት)** — one step-by-step lesson for
   each Words topic (animals, colors, family, food, body). Each lesson climbs
   from words → phrases → sentences → questions → negatives → past tense →
@@ -82,6 +86,8 @@ Open [http://localhost:3000](http://localhost:3000).
 - `src/components/QuizGame.tsx` — the shared multiple-choice quiz UI
 - `prisma/sentences/` — the Sentence Building lessons (`types.ts` describes
   the content model; one file per Words topic)
+- `src/components/SpellingGame.tsx` / `src/lib/spelling.ts` — the spelling
+  tile game and its round builder
 - `src/components/FidelLesson.tsx` / `FidelPuzzles.tsx` — letter-by-letter
   teaching flow and the puzzle games; `src/lib/fidel-puzzles.ts` builds them
 - `src/components/SentenceLesson.tsx` — teaching cards + tile/fill-in exercise

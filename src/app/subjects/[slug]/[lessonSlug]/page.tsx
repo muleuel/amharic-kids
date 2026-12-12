@@ -7,6 +7,8 @@ import { QuizGame } from "@/components/QuizGame";
 import { DialogueGame } from "@/components/DialogueGame";
 import { SentenceLesson } from "@/components/SentenceLesson";
 import { FidelLesson } from "@/components/FidelLesson";
+import { SpellingGame } from "@/components/SpellingGame";
+import { buildMixRounds, buildTopicRounds } from "@/lib/spelling";
 import {
   buildFamilyPuzzles,
   buildLetterCards,
@@ -99,6 +101,27 @@ export default async function LessonPage(
         nextLessonHref={nextLessonHref}
         steps={steps}
         exercises={exercises}
+      />
+    );
+  }
+
+  if (subject.slug === "spelling") {
+    const rounds =
+      lesson.slug === "mix"
+        ? buildMixRounds()
+        : buildTopicRounds(
+            lesson.items.map((i) => ({
+              am: i.wordAm!,
+              en: i.wordEn ?? "",
+              emoji: i.emoji ?? "",
+            })),
+          );
+    return (
+      <SpellingGame
+        lessonId={lesson.id}
+        backHref={backHref}
+        nextLessonHref={nextLessonHref}
+        rounds={rounds}
       />
     );
   }

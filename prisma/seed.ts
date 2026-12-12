@@ -62,6 +62,17 @@ async function main() {
     },
   });
 
+  const spelling = await prisma.subject.create({
+    data: {
+      slug: "spelling",
+      name: "Spelling",
+      nameAm: "ሆሄያት",
+      icon: "🔡",
+      color: "green",
+      order: 4,
+    },
+  });
+
   const sentences = await prisma.subject.create({
     data: {
       slug: "sentences",
@@ -69,7 +80,7 @@ async function main() {
       nameAm: "ዐረፍተ ነገር አመሰራረት",
       icon: "🧩",
       color: "pink",
-      order: 4,
+      order: 5,
     },
   });
 
@@ -80,7 +91,7 @@ async function main() {
       nameAm: "ንግግሮች",
       icon: "💬",
       color: "teal",
-      order: 5,
+      order: 6,
     },
   });
 
@@ -177,6 +188,39 @@ async function main() {
       })),
     });
   }
+
+  // --- Spelling: one lesson per Words topic, plus a mixed round. The words
+  // are the same as the Words section; the page builds the tile rounds. ---
+  for (const [i, category] of WORD_CATEGORIES.entries()) {
+    const lesson = await prisma.lesson.create({
+      data: {
+        subjectId: spelling.id,
+        slug: category.slug,
+        title: category.title,
+        titleAm: category.titleAm,
+        order: i + 1,
+      },
+    });
+    await prisma.item.createMany({
+      data: category.words.map((w, j) => ({
+        lessonId: lesson.id,
+        order: j + 1,
+        wordAm: w.am,
+        wordEn: w.en,
+        emoji: w.emoji,
+        category: category.slug,
+      })),
+    });
+  }
+  await prisma.lesson.create({
+    data: {
+      subjectId: spelling.id,
+      slug: "mix",
+      title: "Spelling Mix",
+      titleAm: "ቅልቅል",
+      order: WORD_CATEGORIES.length + 1,
+    },
+  });
 
   // --- Sentence Building: one lesson per Words topic (steps, then exercise) ---
   for (const [i, sentence] of SENTENCE_LESSONS.entries()) {
@@ -295,6 +339,13 @@ async function main() {
         nameAm: "የቃላት ጠንቋይ",
         icon: "🪄",
         description: "Complete every Words lesson.",
+      },
+      {
+        slug: "spelling-bee",
+        name: "Spelling Bee",
+        nameAm: "የሆሄ ንብ",
+        icon: "🐝",
+        description: "Complete every Spelling lesson.",
       },
       {
         slug: "sentence-builder",
