@@ -1,17 +1,6 @@
 import { FIDEL_FAMILIES, WORD_CATEGORIES } from "../../prisma/content";
 import { shuffle } from "@/lib/quiz";
-
-export type SpellingRound = {
-  id: string;
-  /** The word, e.g. "ውሻ" */
-  word: string;
-  /** Its letters in order, e.g. ["ው", "ሻ"] */
-  letters: string[];
-  english: string;
-  emoji: string;
-  /** Shuffled tiles: every letter of the word plus a few look-alike extras. */
-  tiles: string[];
-};
+import type { TileRound } from "@/lib/tiles";
 
 type WordLike = { am: string; en: string; emoji: string };
 
@@ -40,7 +29,7 @@ function distractors(letters: string[], count: number): string[] {
   return picked;
 }
 
-function makeRound(w: WordLike, index: number, extra: number): SpellingRound {
+function makeRound(w: WordLike, index: number, extra: number): TileRound {
   const letters = splitLetters(w.am);
   let tiles = shuffle([...letters, ...distractors(letters, extra)]);
   // Never hand over the tiles already in the right order.
@@ -49,8 +38,9 @@ function makeRound(w: WordLike, index: number, extra: number): SpellingRound {
   }
   return {
     id: `r${index}`,
-    word: w.am,
-    letters,
+    text: w.am,
+    parts: letters,
+    ending: "",
     english: w.en,
     emoji: w.emoji,
     tiles,
@@ -58,12 +48,12 @@ function makeRound(w: WordLike, index: number, extra: number): SpellingRound {
 }
 
 /** Rounds for a single Words topic (all of its words, shuffled). */
-export function buildTopicRounds(words: WordLike[]): SpellingRound[] {
+export function buildTopicRounds(words: WordLike[]): TileRound[] {
   return shuffle(words).map((w, i) => makeRound(w, i, 2));
 }
 
 /** The mixed lesson: random words from every topic, with more extra tiles. */
-export function buildMixRounds(count = 10): SpellingRound[] {
+export function buildMixRounds(count = 10): TileRound[] {
   const all = WORD_CATEGORIES.flatMap((c) => c.words);
   return shuffle(all)
     .slice(0, count)

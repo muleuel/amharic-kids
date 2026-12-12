@@ -7,7 +7,11 @@ import { QuizGame } from "@/components/QuizGame";
 import { DialogueGame } from "@/components/DialogueGame";
 import { SentenceLesson } from "@/components/SentenceLesson";
 import { FidelLesson } from "@/components/FidelLesson";
-import { SpellingGame } from "@/components/SpellingGame";
+import { TileGame } from "@/components/TileGame";
+import {
+  buildMixSentenceRounds,
+  buildTopicSentenceRounds,
+} from "@/lib/sentence-puzzles";
 import { buildMixRounds, buildTopicRounds } from "@/lib/spelling";
 import {
   buildFamilyPuzzles,
@@ -105,6 +109,24 @@ export default async function LessonPage(
     );
   }
 
+  // "build-*" lessons are the Sentence Puzzles section of Sentence Building.
+  if (subject.slug === "sentences" && lesson.slug.startsWith("build-")) {
+    const topic = lesson.slug.slice("build-".length);
+    return (
+      <TileGame
+        variant="words"
+        lessonId={lesson.id}
+        backHref={backHref}
+        nextLessonHref={nextLessonHref}
+        rounds={
+          topic === "mix"
+            ? buildMixSentenceRounds()
+            : buildTopicSentenceRounds(topic)
+        }
+      />
+    );
+  }
+
   if (subject.slug === "spelling") {
     const rounds =
       lesson.slug === "mix"
@@ -117,7 +139,8 @@ export default async function LessonPage(
             })),
           );
     return (
-      <SpellingGame
+      <TileGame
+        variant="letters"
         lessonId={lesson.id}
         backHref={backHref}
         nextLessonHref={nextLessonHref}

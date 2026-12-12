@@ -5,13 +5,38 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { submitLessonResult } from "@/app/actions";
 import { SpeakButton } from "@/components/SpeakButton";
-import type { SpellingRound } from "@/lib/spelling";
+import { matchesAnswer, type TileRound } from "@/lib/tiles";
 
 type Result = Awaited<ReturnType<typeof submitLessonResult>>;
-type Outcome = { word: string; emoji: string; english: string; clean: boolean };
+type Outcome = TileRound & { clean: boolean };
+/** "letters" spells a word; "words" builds a sentence. */
+type Variant = "letters" | "words";
 
 const MAX_HINTS = 3;
 const MAX_SLIPS = 1;
+
+const STYLE = {
+  letters: {
+    title: "ቃሉን በፊደላት አሰባስቡ።",
+    subtitle: "Tap the letters to spell the word you see.",
+    summary: "words spelled cleanly!",
+    retryNote: "try this word again later for a clean spell!",
+    accent: "bg-green",
+    filled: "border-green-dark bg-green/10",
+    slot: "h-16 w-14 text-4xl",
+    tile: "px-5 py-3 text-4xl",
+  },
+  words: {
+    title: "ቃላቱን በማስተካከል ዐረፍተ ነገሩን ሥሩ።",
+    subtitle: "Tap the words in order to build the sentence.",
+    summary: "sentences built cleanly!",
+    retryNote: "try this sentence again later for a clean build!",
+    accent: "bg-pink",
+    filled: "border-pink-dark bg-pink/10",
+    slot: "h-14 min-w-20 px-3 text-2xl",
+    tile: "px-4 py-3 text-2xl",
+  },
+} as const;
 
 function formatTime(total: number) {
   const m = Math.floor(total / 60);
@@ -19,18 +44,21 @@ function formatTime(total: number) {
   return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
 }
 
-export function SpellingGame({
+export function TileGame({
+  variant,
   lessonId,
   backHref,
   nextLessonHref,
   rounds,
 }: {
+  variant: Variant;
   lessonId: string;
   backHref: string;
   nextLessonHref: string | null;
-  rounds: SpellingRound[];
+  rounds: TileRound[];
 }) {
   const router = useRouter();
+  const style = STYLE[variant];
   const [index, setIndex] = useState(0);
   const [outcomes, setOutcomes] = useState<Outcome[]>([]);
   const [seconds, setSeconds] = useState(0);
@@ -45,11 +73,7 @@ export function SpellingGame({
   }, [running]);
 
   async function handleRoundDone(clean: boolean) {
-    const round = rounds[index];
-    const next = [
-      ...outcomes,
-      { word: round.word, emoji: round.emoji, english: round.english, clean },
-    ];
+    const next = [...outcomes, { ...rounds[index], clean }];
     setOutcomes(next);
     if (index < rounds.length - 1) {
       setIndex(index + 1);
@@ -77,12 +101,12 @@ export function SpellingGame({
   if (result) {
     const cleanCount = outcomes.filter((o) => o.clean).length;
     return (
-      <div className="mx-auto flex w-full max-w-md flex-1 flex-col items-center justify-center gap-6 px-4 py-10 text-center">
+      <div className="mx-auto flex w-full max-w-lg flex-1 flex-col items-center justify-center gap-6 px-4 py-10 text-center">
         <div className="animate-pop text-7xl">
           {result.bestStars === 3 ? "🏆" : result.bestStars > 0 ? "🎉" : "💪"}
         </div>
         <h2 className="text-3xl font-extrabold">
-          {cleanCount} / {rounds.length} words spelled cleanly!
+          {cleanCount} / {rounds.length} {style.summary}
         </h2>
         <div className="text-4xl">
           {"⭐".repeat(result.bestStars)}
@@ -95,7 +119,7 @@ export function SpellingGame({
         <ul className="flex w-full flex-col gap-2 text-left">
           {outcomes.map((o) => (
             <li
-              key={o.word}
+              key={o.id}
               className={`flex items-center gap-3 rounded-2xl border-2 px-4 py-2 ${
                 o.clean
                   ? "border-green bg-green/10"
@@ -103,8 +127,10 @@ export function SpellingGame({
               }`}
             >
               <span className="text-2xl">{o.emoji}</span>
-              <span className="font-ethiopic text-2xl font-bold">{o.word}</span>
-              <span className="flex-1 text-foreground/60">{o.english}</span>
+              <span className="flex flex-1 flex-wrap items-baseline gap-x-3">
+                <span className="font-ethiopic text-xl font-bold">{o.text}</span>
+                <span className="text-foreground/60">{o.english}</span>
+              </span>
               <span className="text-xl">{o.clean ? "✅" : "🔁"}</span>
             </li>
           ))}
@@ -132,7 +158,7 @@ export function SpellingGame({
           {nextLessonHref && (
             <Link
               href={nextLessonHref}
-              className="chunky-btn bg-green px-5 py-3 text-white"
+              className={`chunky-btn ${style.accent} px-5 py-3 text-white`}
             >
               Next Lesson →
             </Link>
@@ -161,7 +187,7 @@ export function SpellingGame({
         </Link>
         <div className="h-4 flex-1 overflow-hidden rounded-full bg-foreground/10">
           <div
-            className="h-full bg-green transition-all"
+            className={`h-full ${style.accent} transition-all`}
             style={{ width: `${(index / rounds.length) * 100}%` }}
           />
         </div>
@@ -173,8 +199,9 @@ export function SpellingGame({
         </span>
       </div>
 
-      <SpellingRoundView
+      <RoundView
         key={round.id}
+        variant={variant}
         round={round}
         isLast={index === rounds.length - 1}
         submitting={submitting}
@@ -184,20 +211,23 @@ export function SpellingGame({
   );
 }
 
-// ------------------------------------------------------------- one word
+// ------------------------------------------------------------- one round
 
-function SpellingRoundView({
+function RoundView({
+  variant,
   round,
   isLast,
   submitting,
   onDone,
 }: {
-  round: SpellingRound;
+  variant: Variant;
+  round: TileRound;
   isLast: boolean;
   submitting: boolean;
   onDone: (clean: boolean) => void;
 }) {
-  const { letters, tiles } = round;
+  const { parts, tiles } = round;
+  const style = STYLE[variant];
   const [placed, setPlaced] = useState<number[]>([]);
   const [hintsLeft, setHintsLeft] = useState(MAX_HINTS);
   const [hintsUsed, setHintsUsed] = useState(0);
@@ -210,12 +240,12 @@ function SpellingRoundView({
 
   function evaluate(next: number[]) {
     setPlaced(next);
-    if (next.length < letters.length) {
+    if (next.length < parts.length) {
       setStatus("playing");
       return;
     }
-    const ok = next.every((t, i) => tiles[t] === letters[i]);
-    if (ok) {
+    const attempt = next.map((t) => tiles[t]);
+    if (matchesAnswer(attempt, parts)) {
       setStatus("correct");
     } else {
       setSlips((s) => s + 1);
@@ -240,15 +270,15 @@ function SpellingRoundView({
     setStatus("playing");
   }
 
-  // A hint keeps the letters that are already right, drops the rest, and
-  // places the next correct letter for the child.
+  // A hint keeps the pieces that are already right, drops the rest, and
+  // places the next correct one for the child.
   function giveHint() {
     if (hintsLeft === 0 || status === "correct") return;
     let good = 0;
-    while (good < placed.length && tiles[placed[good]] === letters[good]) good++;
+    while (good < placed.length && tiles[placed[good]] === parts[good]) good++;
     const keep = placed.slice(0, good);
     const nextTile = tiles.findIndex(
-      (t, i) => t === letters[good] && !keep.includes(i),
+      (t, i) => t === parts[good] && !keep.includes(i),
     );
     setHintsLeft(hintsLeft - 1);
     setHintsUsed(hintsUsed + 1);
@@ -258,36 +288,44 @@ function SpellingRoundView({
   return (
     <div className="bubble-card flex flex-1 flex-col items-center gap-6 border-white bg-white p-6 sm:p-8">
       <div className="text-center">
-        <h2 className="font-ethiopic text-2xl font-extrabold">
-          ቃሉን በፊደላት አሰባስቡ።
-        </h2>
+        <h2 className="font-ethiopic text-2xl font-extrabold">{style.title}</h2>
         <p className="mt-1 text-sm font-semibold text-foreground/50">
-          Tap the letters to spell the word you see.
+          {style.subtitle}
         </p>
       </div>
 
       <div className="flex items-center gap-4">
-        <div className="flex flex-col items-center rounded-3xl bg-sun/20 px-8 py-4">
-          <span className="text-8xl leading-none">{round.emoji}</span>
-          <span className="mt-2 text-lg font-bold text-foreground/60">
+        <div className="flex flex-col items-center rounded-3xl bg-sun/20 px-8 py-4 text-center">
+          <span
+            className={`leading-none ${variant === "letters" ? "text-8xl" : "text-6xl"}`}
+          >
+            {round.emoji}
+          </span>
+          <span
+            className={`mt-2 font-bold ${
+              variant === "letters"
+                ? "text-lg text-foreground/60"
+                : "text-2xl text-foreground/80"
+            }`}
+          >
             {round.english}
           </span>
         </div>
-        <SpeakButton text={round.word} />
+        <SpeakButton text={round.text} />
       </div>
 
-      <div className="flex flex-wrap justify-center gap-2">
-        {letters.map((_, slot) => {
+      <div className="flex flex-wrap items-end justify-center gap-2">
+        {parts.map((_, slot) => {
           const tileIndex = placed[slot];
           const filled = tileIndex !== undefined;
-          let style = "border-dashed border-foreground/25 bg-foreground/5";
-          if (filled) style = "border-green-dark bg-green/10";
-          if (status === "correct") style = "border-green bg-green/25";
-          if (status === "wrong") style = "border-pink bg-pink/15";
+          let look = "border-dashed border-foreground/25 bg-foreground/5";
+          if (filled) look = style.filled;
+          if (status === "correct") look = "border-green bg-green/25";
+          if (status === "wrong") look = "border-pink bg-pink/15";
           return (
             <span
               key={slot}
-              className={`font-ethiopic flex h-16 w-14 items-center justify-center rounded-xl border-4 text-4xl font-bold ${style} ${
+              className={`font-ethiopic flex items-center justify-center rounded-xl border-4 font-bold ${style.slot} ${look} ${
                 status === "wrong" ? "animate-wiggle" : ""
               }`}
             >
@@ -295,25 +333,34 @@ function SpellingRoundView({
             </span>
           );
         })}
+        {round.ending && (
+          <span className="font-ethiopic text-3xl font-bold">
+            {round.ending}
+          </span>
+        )}
       </div>
 
       {status === "correct" ? (
         <>
-          <p className="animate-pop rounded-2xl bg-green/15 px-4 py-2 text-lg font-extrabold text-green-dark">
+          <p className="animate-pop rounded-2xl bg-green/15 px-4 py-2 text-center text-lg font-extrabold text-green-dark">
             ትክክል ነው! 🎉{" "}
-            <span className="font-ethiopic text-2xl">{round.word}</span>
+            <span className="font-ethiopic text-2xl">
+              {/* What the child built, which may be an accepted variant. */}
+              {placed.map((t) => tiles[t]).join(variant === "words" ? " " : "")}
+              {round.ending}
+            </span>
           </p>
           {!clean && (
             <p className="text-sm font-semibold text-foreground/60">
               {hintsUsed > 0
-                ? "You used a hint — try this word again later for a clean spell!"
+                ? `You used a hint — ${style.retryNote}`
                 : "A few slips this time — you'll nail it next round!"}
             </p>
           )}
           <button
             onClick={() => onDone(clean)}
             disabled={submitting}
-            className="chunky-btn bg-green px-8 py-3 text-lg text-white disabled:opacity-60"
+            className={`chunky-btn ${style.accent} px-8 py-3 text-lg text-white disabled:opacity-60`}
           >
             {submitting ? "Saving..." : isLast ? "Finish 🏁" : "Next →"}
           </button>
@@ -321,8 +368,9 @@ function SpellingRoundView({
       ) : (
         <>
           {status === "wrong" && (
-            <p className="rounded-2xl bg-pink/15 px-4 py-2 font-bold text-pink-dark">
-              ትክክል አይደለም — ⌫ ን ነክታችሁ እንደገና ሞክሩ። Not quite — tap ⌫ and try again.
+            <p className="rounded-2xl bg-pink/15 px-4 py-2 text-center font-bold text-pink-dark">
+              ትክክል አይደለም — ⌫ ን ነክታችሁ እንደገና ሞክሩ። Not quite — tap ⌫ and try
+              again.
             </p>
           )}
           <div className="flex flex-wrap justify-center gap-3">
@@ -331,7 +379,7 @@ function SpellingRoundView({
                 key={i}
                 disabled={placed.includes(i) || status !== "playing"}
                 onClick={() => tapTile(i)}
-                className={`chunky-btn font-ethiopic border-4 border-foreground/15 bg-white px-5 py-3 text-4xl font-bold ${
+                className={`chunky-btn font-ethiopic border-4 border-foreground/15 bg-white font-bold ${style.tile} ${
                   placed.includes(i) ? "invisible" : "disabled:opacity-40"
                 }`}
               >

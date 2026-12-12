@@ -189,6 +189,27 @@ async function main() {
     });
   }
 
+  // --- Sentence Puzzles: a second section of Sentence Building. The page
+  // builds word-tile rounds from the lessons' example sentences. ---
+  await prisma.lesson.createMany({
+    data: [
+      ...SENTENCE_LESSONS.map((s, i) => ({
+        subjectId: sentences.id,
+        slug: `build-${s.slug}`,
+        title: s.title,
+        titleAm: s.titleAm,
+        order: SENTENCE_LESSONS.length + i + 1,
+      })),
+      {
+        subjectId: sentences.id,
+        slug: "build-mix",
+        title: "Sentence Mix",
+        titleAm: "ቅልቅል",
+        order: SENTENCE_LESSONS.length * 2 + 1,
+      },
+    ],
+  });
+
   // --- Spelling: one lesson per Words topic, plus a mixed round. The words
   // are the same as the Words section; the page builds the tile rounds. ---
   for (const [i, category] of WORD_CATEGORIES.entries()) {

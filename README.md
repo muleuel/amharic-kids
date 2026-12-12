@@ -27,6 +27,10 @@ earning stars and badges along the way.
   a short paragraph, with color-coded word breakdowns (subject / object /
   verb / describing word), then ends with an exercise: tap word tiles into
   the right order, or pick the word that completes the sentence.
+- **Sentence Puzzles** — a second section inside Sentence Building: read
+  the English sentence, then build it from word tiles (with decoys such as
+  ናት / ናቸው), with backspace, 3 hints and a timer. One puzzle set per topic
+  plus a random Sentence Mix, drawn from the lessons' example sentences.
 - **Conversations** — scripted dialogues (Family, Education, Time &
   Calendar, Greetings, Baptism, New Year, Calendar & Seasons, Meskel)
   between two recurring characters, read line by line, followed by
@@ -86,8 +90,9 @@ Open [http://localhost:3000](http://localhost:3000).
 - `src/components/QuizGame.tsx` — the shared multiple-choice quiz UI
 - `prisma/sentences/` — the Sentence Building lessons (`types.ts` describes
   the content model; one file per Words topic)
-- `src/components/SpellingGame.tsx` / `src/lib/spelling.ts` — the spelling
-  tile game and its round builder
+- `src/components/TileGame.tsx` — the tile game shared by Spelling and
+  Sentence Puzzles; `src/lib/spelling.ts` and `src/lib/sentence-puzzles.ts`
+  build their rounds
 - `src/components/FidelLesson.tsx` / `FidelPuzzles.tsx` — letter-by-letter
   teaching flow and the puzzle games; `src/lib/fidel-puzzles.ts` builds them
 - `src/components/SentenceLesson.tsx` — teaching cards + tile/fill-in exercise

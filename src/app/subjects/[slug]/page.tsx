@@ -13,6 +13,8 @@ type LessonRow = {
   unlocked: boolean;
 };
 
+const FIRST_PUZZLE_SLUG = "build-animals";
+
 export default async function SubjectPage(
   props: PageProps<"/subjects/[slug]">,
 ) {
@@ -38,6 +40,8 @@ export default async function SubjectPage(
   const rows: LessonRow[] = [];
   let previousCompleted = true;
   for (const lesson of subject.lessons) {
+    // The puzzle section unlocks on its own, starting from its first puzzle.
+    if (lesson.slug === FIRST_PUZZLE_SLUG) previousCompleted = true;
     const p = progressByLesson.get(lesson.id);
     rows.push({
       id: lesson.id,
@@ -49,6 +53,23 @@ export default async function SubjectPage(
     });
     previousCompleted = p?.completed ?? false;
   }
+
+  // Sentence Building has two sections: the lessons, then the puzzles.
+  const sections =
+    subject.slug === "sentences"
+      ? [
+          {
+            title: "📖 Lessons",
+            titleAm: "ትምህርቶች",
+            lessons: rows.filter((r) => !r.slug.startsWith("build-")),
+          },
+          {
+            title: "🧱 Sentence Puzzles",
+            titleAm: "ዐረፍተ ነገር ገጠማ",
+            lessons: rows.filter((r) => r.slug.startsWith("build-")),
+          },
+        ]
+      : [{ title: "", titleAm: "", lessons: rows }];
 
   return (
     <div className="mx-auto flex w-full max-w-4xl flex-1 flex-col gap-6 px-4 py-8">
@@ -81,8 +102,18 @@ export default async function SubjectPage(
         )}
       </div>
 
-      <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-3">
-        {rows.map((lesson) => {
+      {sections.map((section) => (
+        <section key={section.title || "all"} className="flex flex-col gap-4">
+          {section.title && (
+            <h2 className="flex flex-wrap items-baseline gap-2 text-2xl font-extrabold">
+              <span>{section.title}</span>
+              <span className="font-ethiopic text-xl text-foreground/50">
+                {section.titleAm}
+              </span>
+            </h2>
+          )}
+          <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-3">
+        {section.lessons.map((lesson) => {
           const card = (
             <div
               className={`bubble-card flex flex-col items-center gap-1 bg-white p-4 text-center ${
@@ -114,7 +145,9 @@ export default async function SubjectPage(
             </Link>
           );
         })}
-      </div>
+          </div>
+        </section>
+      ))}
     </div>
   );
 }
