@@ -22,7 +22,10 @@ earning stars and badges along the way.
   timer. One lesson per Words topic plus a random Spelling Mix; a word counts
   as spelled cleanly with no hints and at most one slip.
 - **Sentence Building (ዐረፍተ ነገር አመሰራረት)** — one step-by-step lesson for
-  each Words topic (animals, colors, family, food, body). Each lesson climbs
+  each Words topic (animals, colors, family, food, body) plus four advanced
+  topics — Friendship (ጓደኝነት), Cleanliness & Hygiene (ፅዳትና ንፅህና),
+  Habits (ልማድ) and Traffic Safety (የትራፊክ ደህንነት) — that add reasons,
+  conditions, commands, "must/should", comparisons and more. Each lesson climbs
   from words → phrases → sentences → questions → negatives → past tense →
   a short paragraph, with color-coded word breakdowns (subject / object /
   verb / describing word), then ends with an exercise: tap word tiles into
@@ -32,7 +35,8 @@ earning stars and badges along the way.
   ናት / ናቸው), with backspace, 3 hints and a timer. One puzzle set per topic
   plus a random Sentence Mix, drawn from the lessons' example sentences.
 - **Conversations** — scripted dialogues (Family, Education, Time &
-  Calendar, Greetings, Baptism, New Year, Calendar & Seasons, Meskel)
+  Calendar, Greetings, Baptism, New Year, Calendar & Seasons, Meskel, plus the long Friendship,
+  Hygiene, Habits and Traffic Safety conversations)
   between two recurring characters, read line by line, followed by
   comprehension questions — a step up for kids ready for full sentences.
 - **Pronunciation** — tap-to-hear audio via the browser's built-in
@@ -89,7 +93,8 @@ Open [http://localhost:3000](http://localhost:3000).
 - `src/lib/quiz.ts` — builds multiple-choice questions per subject type
 - `src/components/QuizGame.tsx` — the shared multiple-choice quiz UI
 - `prisma/sentences/` — the Sentence Building lessons (`types.ts` describes
-  the content model; one file per Words topic)
+  the content model; one file per topic)
+- `prisma/dialogues/advanced.ts` — the longer, more advanced conversations
 - `src/components/TileGame.tsx` — the tile game shared by Spelling and
   Sentence Puzzles; `src/lib/spelling.ts` and `src/lib/sentence-puzzles.ts`
   build their rounds

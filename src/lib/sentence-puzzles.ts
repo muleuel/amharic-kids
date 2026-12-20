@@ -13,6 +13,10 @@ const TOPIC_EMOJI: Record<string, string> = {
   family: "👨‍👩‍👧",
   food: "🍽️",
   body: "🧍",
+  friendship: "🤝",
+  hygiene: "🧼",
+  habits: "⏰",
+  traffic: "🚦",
 };
 
 type Sentence = {

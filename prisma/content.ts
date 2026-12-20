@@ -1,3 +1,5 @@
+import { ADVANCED_DIALOGUES } from "./dialogues/advanced";
+
 // Source data for the seed script. Kept separate from seed.ts so the raw
 // content (which is large) is easy to scan and extend on its own.
 
@@ -1247,4 +1249,7 @@ export const DIALOGUE_LESSONS: DialogueLesson[] = [
       },
     ],
   },
+
+  // Longer, more advanced conversations (prisma/dialogues/advanced.ts)
+  ...ADVANCED_DIALOGUES,
 ];
