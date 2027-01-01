@@ -22,9 +22,9 @@ earning stars and badges along the way.
   timer. One lesson per Words topic plus a random Spelling Mix; a word counts
   as spelled cleanly with no hints and at most one slip.
 - **Sentence Building (ዐረፍተ ነገር አመሰራረት)** — one step-by-step lesson for
-  each Words topic (animals, colors, family, food, body) plus four advanced
+  each Words topic (animals, colors, family, food, body) plus five advanced
   topics — Friendship (ጓደኝነት), Cleanliness & Hygiene (ፅዳትና ንፅህና),
-  Habits (ልማድ) and Traffic Safety (የትራፊክ ደህንነት) — that add reasons,
+  Habits (ልማድ), Traffic Safety (የትራፊክ ደህንነት) and Ethiopian Christmas (ገና) — that add reasons,
   conditions, commands, "must/should", comparisons and more. Each lesson climbs
   from words → phrases → sentences → questions → negatives → past tense →
   a short paragraph, with color-coded word breakdowns (subject / object /
@@ -36,7 +36,7 @@ earning stars and badges along the way.
   plus a random Sentence Mix, drawn from the lessons' example sentences.
 - **Conversations** — scripted dialogues (Family, Education, Time &
   Calendar, Greetings, Baptism, New Year, Calendar & Seasons, Meskel, plus the long Friendship,
-  Hygiene, Habits and Traffic Safety conversations)
+  Hygiene, Habits, Traffic Safety and Christmas conversations)
   between two recurring characters, read line by line, followed by
   comprehension questions — a step up for kids ready for full sentences.
 - **Pronunciation** — tap-to-hear audio via the browser's built-in
@@ -95,6 +95,8 @@ Open [http://localhost:3000](http://localhost:3000).
 - `prisma/sentences/` — the Sentence Building lessons (`types.ts` describes
   the content model; one file per topic)
 - `prisma/dialogues/advanced.ts` — the longer, more advanced conversations
+- `prisma/words/advanced.ts` — advanced word lessons (ገና), shown as study
+  cards before the quiz
 - `src/components/TileGame.tsx` — the tile game shared by Spelling and
   Sentence Puzzles; `src/lib/spelling.ts` and `src/lib/sentence-puzzles.ts`
   build their rounds

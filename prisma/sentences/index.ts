@@ -8,6 +8,7 @@ import { FRIENDSHIP } from "./friendship";
 import { HYGIENE } from "./hygiene";
 import { HABITS } from "./habits";
 import { TRAFFIC } from "./traffic";
+import { CHRISTMAS } from "./christmas";
 
 // The first five mirror the topics of the Words subject (same order as
 // WORD_CATEGORIES in prisma/content.ts); the rest are advanced lessons.
@@ -21,4 +22,5 @@ export const SENTENCE_LESSONS: SentenceLessonEntry[] = [
   HYGIENE,
   HABITS,
   TRAFFIC,
+  CHRISTMAS,
 ];

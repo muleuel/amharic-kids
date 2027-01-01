@@ -17,7 +17,7 @@ export const HYGIENE: SentenceLessonEntry = {
         { am: "ሳሙና", en: "soap 🧼" },
         { am: "ውሃ", en: "water 💧" },
         { am: "ፎጣ", en: "towel" },
-        { am: "የጥርስ ብሩሽ", en: "toothbrush 🪥" },
+        { am: "የጥርስ ብሩሽ", en: "toothbrush" },
         { am: "ጥፍር", en: "nail" },
         { am: "ጀርም", en: "germ 🦠" },
         { am: "በሽታ", en: "disease" },

@@ -7,6 +7,7 @@ export type Question = {
   correct: string;
   options: string[];
   hint?: string;
+  caption?: string;
 };
 
 export function shuffle<T>(arr: T[]): T[] {

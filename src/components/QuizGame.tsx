@@ -218,5 +218,12 @@ function Prompt({ question }: { question: Question }) {
       </div>
     );
   }
-  return <div className="text-8xl">{question.prompt}</div>;
+  return (
+    <div className="flex flex-col items-center gap-3 text-center">
+      <div className="text-8xl">{question.prompt}</div>
+      {question.caption && (
+        <p className="text-xl font-bold">{question.caption}</p>
+      )}
+    </div>
+  );
 }

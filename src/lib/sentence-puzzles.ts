@@ -17,6 +17,7 @@ const TOPIC_EMOJI: Record<string, string> = {
   hygiene: "🧼",
   habits: "⏰",
   traffic: "🚦",
+  christmas: "⛪",
 };
 
 type Sentence = {

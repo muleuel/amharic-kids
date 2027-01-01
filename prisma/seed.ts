@@ -10,6 +10,7 @@ import {
 } from "./content";
 import dictionaryData from "./dictionary-data.json";
 import { SENTENCE_LESSONS } from "./sentences";
+import { ADVANCED_WORD_CATEGORIES } from "./words/advanced";
 
 const adapter = new PrismaBetterSqlite3({
   url: process.env.DATABASE_URL ?? "file:./dev.db",
@@ -167,7 +168,8 @@ async function main() {
   });
 
   // --- Words: one lesson per vocabulary category ---
-  for (const [i, category] of WORD_CATEGORIES.entries()) {
+  const wordLessons = [...WORD_CATEGORIES, ...ADVANCED_WORD_CATEGORIES];
+  for (const [i, category] of wordLessons.entries()) {
     const lesson = await prisma.lesson.create({
       data: {
         subjectId: words.id,

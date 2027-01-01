@@ -4,6 +4,7 @@ import { getActiveKid } from "@/lib/kid-session";
 import { buildQuestions, shuffle } from "@/lib/quiz";
 import { buildTiles } from "@/lib/sentence";
 import { QuizGame } from "@/components/QuizGame";
+import { WordStudy } from "@/components/WordStudy";
 import { DialogueGame } from "@/components/DialogueGame";
 import { SentenceLesson } from "@/components/SentenceLesson";
 import { FidelLesson } from "@/components/FidelLesson";
@@ -20,6 +21,7 @@ import {
   findFamily,
 } from "@/lib/fidel-puzzles";
 import type { SentenceExample } from "../../../../../prisma/sentences/types";
+import { ADVANCED_WORD_CATEGORIES } from "../../../../../prisma/words/advanced";
 
 export default async function LessonPage(
   props: PageProps<"/subjects/[slug]/[lessonSlug]">,
@@ -170,13 +172,34 @@ export default async function LessonPage(
 
   const questions = buildQuestions(subject.slug, lesson.slug, lesson.items);
 
-  return (
-    <QuizGame
-      lessonId={lesson.id}
-      subjectSlug={subject.slug}
-      backHref={backHref}
-      nextLessonHref={nextLessonHref}
-      questions={questions}
-    />
-  );
+  const quizProps = {
+    lessonId: lesson.id,
+    subjectSlug: subject.slug,
+    backHref,
+    nextLessonHref,
+  };
+
+  // Advanced word lessons teach each word before quizzing it. Their quiz
+  // also shows the English, since a picture alone can't tell words apart.
+  const advanced =
+    subject.slug === "words"
+      ? ADVANCED_WORD_CATEGORIES.find((c) => c.slug === lesson.slug)
+      : undefined;
+  if (advanced) {
+    return (
+      <WordStudy
+        {...quizProps}
+        title={advanced.titleAm}
+        intro={advanced.intro}
+        words={advanced.words}
+        questions={questions.map((q) => ({
+          ...q,
+          caption: q.hint,
+          hint: undefined,
+        }))}
+      />
+    );
+  }
+
+  return <QuizGame {...quizProps} questions={questions} />;
 }
